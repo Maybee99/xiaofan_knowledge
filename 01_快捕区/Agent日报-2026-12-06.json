@@ -1,0 +1,1246 @@
+{
+  "meta": {
+    "date": "2026-12-06",
+    "title": "Horizon 每日速递",
+    "generated_at": "2026-12-06T03:06:04Z",
+    "total_fetched": 74,
+    "total_selected": 38
+  },
+  "sections": [
+    {
+      "key": "energy",
+      "title": "🔋 能源政策资讯",
+      "items": [
+        {
+          "rank": 1,
+          "headline": "中国光伏发电装机首次超过煤电",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxWmw1c0d1OVRka3M2ckFmbTJmejdqeS11a1NibGNtbkJybHFZM2VKbUZfdDlrQzhIdE5iUy1KOVNNaThPSElwdEJISG1nWThMeFZiUlVHRlBlSjBFemlv?oc=5",
+          "tldr": "2026年前三季度，中国光伏发电装机容量首次超过煤电，风电、太阳能发电累计装机达到20.1亿千瓦，约占全球新能源总装机的一半。",
+          "summary": "2026年前三季度，中国光伏发电装机容量首次超过煤电，风电、太阳能发电累计装机达到20.1亿千瓦，约占全球新能源总装机的一半。 这一里程碑标志着中国电力结构发生结构性转变，表明可再生能源正成为新增装机的主力，并巩固了国家的能源转型目标。这对电网规划、能源政策以及储能和灵活性解决方案的投资具有重大影响。 数据涵盖2026年前三季度，显示非化石能源已占总装机容量的大部分，但由于光伏利用小时数较低，其实际发电量仍落后于煤电。化石能源仍是电网稳定运行的支撑。",
+          "source_type": "google_news",
+          "source_name": "中工网",
+          "published": "12月5日 06:52",
+          "score": 8.0,
+          "tags": [
+            "清洁能源",
+            "光伏发电",
+            "能源转型",
+            "电力装机",
+            "能源政策"
+          ],
+          "background": "装机容量是指系统能够产生的最大功率，而非实际发电量。光伏的容量系数低于煤电，意味着单位装机容量的发电量较少。中国一直在快速扩大可再生能源，近年来风电和太阳能合计已超过总装机容量的40%。",
+          "references": [
+            {
+              "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电_新闻频道_央视网...",
+              "url": "https://news.cctv.com/2026/12/05/ARTIp9vmMTtkXvyc6Qqy5yK7261205.shtml"
+            },
+            {
+              "title": "光伏装机 - 百度百科",
+              "url": "https://baike.baidu.com/item/%E5%85%89%E4%BC%8F%E8%A3%85%E6%9C%BA/68754395"
+            },
+            {
+              "title": "电力装机结构 - 百度百科",
+              "url": "https://baike.baidu.com/item/%E7%94%B5%E5%8A%9B%E8%A3%85%E6%9C%BA%E7%BB%93%E6%9E%84/69590919"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "headline": "伊拉克因配额分歧考虑退出或暂停OPEC成员资格",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHlqNXVEd0Q2bzJkMGZOVmpwV3ZLN3JNTkc3aHF1NGtVUzlta0hsVmFRaVB0OVNnc19sMlY0UG9ZdGpxOWUwZjdXQlU4cVRicUdnNmdLdlpITS1wTFdVbHEtQVdqR0s5OE9vcU1zc0dFb2Exa0VCUkdHN0NoWUZrYkp6MWRJTE9rcUZRaEdDb2NzQXpZcWRZYklzNE1WTFQ2c1lkVw?oc=5",
+          "tldr": "据海湾新闻和商业标准报报道，在沙特阿拉伯拒绝伊拉克将石油产量上限提高至每日590万桶的请求后，伊拉克正考虑暂停或退出OPEC成员资格。",
+          "summary": "据海湾新闻和商业标准报报道，在沙特阿拉伯拒绝伊拉克将石油产量上限提高至每日590万桶的请求后，伊拉克正考虑暂停或退出OPEC成员资格。伊拉克官员否认产能评估分歧构成与沙特的冲突，但该问题已升级为潜在的成员资格危机。 伊拉克是OPEC第二大石油生产国，其退出或暂停成员资格将显著削弱该组织管理全球石油供应和价格的能力。这一事态也凸显了OPEC内部日益严重的凝聚力问题，可能鼓励其他成员国挑战产量配额。 争端核心在于伊拉克的产能评估及其提高配额的请求，沙特官员拒绝了这一请求。伊拉克官员表示，其在产能评估上的立场并不构成与沙特的争端，但考虑暂停或退出成员资格表明其对配额制度深感不满。",
+          "source_type": "google_news",
+          "source_name": "IndexBox",
+          "published": "12月5日 04:31",
+          "score": 8.0,
+          "tags": [
+            "OPEC",
+            "伊拉克",
+            "沙特",
+            "能源政策",
+            "石油市场"
+          ],
+          "background": "OPEC是由主要石油生产国组成的卡特尔组织，通过协调产量水平来影响全球油价。成员国根据其评估产能获得生产配额，围绕配额的争端屡见不鲜。伊拉克严重依赖石油收入，长期寻求更高配额以资助经济，而该组织最大生产国沙特阿拉伯往往抵制此类增产以维持价格稳定。",
+          "references": [
+            {
+              "title": "Iraq considers OPEC exit over oil production quota dispute",
+              "url": "https://gulfnews.com/business/energy/iraq-considers-suspending-opec-membership-over-oil-production-dispute-1.500766480"
+            },
+            {
+              "title": "Iraq denies intention to suspend OPEC membership, dispute ...",
+              "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+            },
+            {
+              "title": "Iraq considers suspending OPEC membership over production ...",
+              "url": "https://www.business-standard.com/world-news/iraq-considers-suspending-opec-membership-over-production-quota-clash-126113001043_1.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "headline": "IEA警告：LNG运输中断风险下，全球煤炭需求或创新高",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95SlFBZWxmWnRQbDZhU2NBN2dnd1QxUDR4VDFGRm5VSEw0bHViZEtZWVluLWlJLUtPOTljSjRvdkxpOWJxdHllZg?oc=5",
+          "tldr": "国际能源署（IEA）警告称，全球煤炭需求可能创下历史新高，而如果LNG运输中断持续，明年需求可能再破纪录。",
+          "summary": "国际能源署（IEA）警告称，全球煤炭需求可能创下历史新高，而如果LNG运输中断持续，明年需求可能再破纪录。这一警告发出之际，LNG运输持续受到干扰，尤其是霍尔木兹海峡的运输中断，已推迟了预期中的新增LNG供应潮。 这一预测凸显了全球能源安全的脆弱性，因为LNG供应中断可能迫使各国重新依赖煤炭，从而破坏气候目标并影响能源价格。政策制定者和行业分析师需要为潜在的供应链风险做好准备，并考虑在能源安全与脱碳之间取得平衡的策略。 IEA于2025年12月发布的《煤炭2025》报告提供了到2030年的预测，而《煤炭2026年中期更新》则提供了更近期的分析。自3月以来霍尔木兹海峡的航运中断给LNG市场带来了重大不确定性，由于LNG所需的专业化基础设施，替代路线选择极为有限。",
+          "source_type": "google_news",
+          "source_name": "财联社",
+          "published": "12月5日 03:17",
+          "score": 7.0,
+          "tags": [
+            "coal demand",
+            "IEA",
+            "LNG shipping",
+            "energy policy",
+            "global energy markets"
+          ],
+          "background": "国际能源署（IEA）是一个政府间组织，提供关于全球能源市场的权威分析和预测。LNG（液化天然气）是冷却至-161°C的天然气，通过专用船舶运输；霍尔木兹海峡等航道的运输中断会严重影响全球供应。煤炭仍然是全球主要的发电来源，其需求对价格和天然气等替代能源的可用性十分敏感。",
+          "references": [
+            {
+              "title": "Coal 2025 - IEA - International Energy Agency",
+              "url": "https://www.iea.org/reports/coal-2025"
+            },
+            {
+              "title": "Middle East crisis disrupts international natural gas markets ...",
+              "url": "https://www.iea.org/news/middle-east-crisis-disrupts-international-natural-gas-markets-and-delays-global-lng-supply-wave"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "headline": "国家电网、南方电网及南方能源监管局专家解读《电网公平开放监管办法》",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00N0FGa2FMNmxUTk5reHkwZWFYSHV2eUF1S0JKNTNhSlBuUnlnNk16QklrT28yc05uX1JaQWp5WlNNSDBfLUkwcHdwMUdjZnVYdDBIelpkY2ZoNlpJQjdJOEZqT29pbGZIWkRhMnUtR3lnSzJDZ1E?oc=5",
+          "tldr": "国家电网张徐东、南方电网鲁万坤、南方能源监管局郑毅等专家对最新颁布的《电网公平开放监管办法》进行权威解读。",
+          "summary": "国家电网张徐东、南方电网鲁万坤、南方能源监管局郑毅等专家对最新颁布的《电网公平开放监管办法》进行权威解读。该办法由国家发展改革委颁布（2026年第52号令），将于2027年1月1日起施行。文章重点阐述了该办法对中国电力市场化改革的意义，强调公平开放电网接入和支持可再生能源并网。 该办法是中国电力行业的一项重要政策，旨在促进电网公平开放，这对可再生能源并网和电力市场竞争至关重要。来自国家电网、南方电网和监管机构的权威解读增加了内容的权威性和实践指导意义，对能源政策和电力改革领域的专业人士具有较高参考价值。 该办法最初于2021年发布（国能发监管规〔2021〕49号），现升级为国家发展和改革委员会令（2026年第52号），自2027年1月1日起施行。其适用范围包括电源接入各类电网，以及地方独立电网、增量配电网、微电网与省级及以下大电网的互联工程建设项目。",
+          "source_type": "google_news",
+          "source_name": "新浪财经",
+          "published": "12月5日 02:30",
+          "score": 7.0,
+          "tags": [
+            "电网监管",
+            "能源政策",
+            "电力改革",
+            "公平开放",
+            "中国电力"
+          ],
+          "background": "《电网公平开放监管办法》旨在规范电网公平开放行为，加强监管，保护相关各方合法权益和社会公共利益。电网是连接电力生产与消费的自然垄断基础设施，对保障电力可靠供应和支撑新能源消纳至关重要。中国一直在推进电力市场化改革，以提高电网服务的透明度和无歧视开放，该办法是这一努力的重要组成部分。",
+          "references": [
+            {
+              "title": "全文+解读：国家发展改革委颁布《电网公平开放监管办法》",
+              "url": "https://www.sohu.com/a/1110765332_480400"
+            },
+            {
+              "title": "《电网公平开放监管办法》解读之四丨完善电网公平开放监管体系 助力新...",
+              "url": "https://finance.sina.com.cn/wm/2026-12-05/doc-inkcanzh4893415.shtml"
+            },
+            {
+              "title": "官方解读 | 《电网公平开放监管办法》-北极星电力新闻网",
+              "url": "https://m.bjx.com.cn/mnews/20261204/1522926.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "headline": "砂拉越在IDECS26发布首款本土设计GaN功率半导体芯片",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05MEJUVXhuQVJfVWRPN3JEZjdzZUlyLXlZa2pJdXp0UUo1UGJrU0dOQ0FPTzcwUjdLM1hMQ2cyVldjU1AxUGU5b0JiRzN6X3A5d1FicFJwVl9uSm50bjJNWGFjQWIydw?oc=5",
+          "tldr": "SMD Semiconductor Sdn Bhd于10月6日在砂拉越国际数字经济会议（IDECS）2026开幕式上发布了砂拉越首款本土设计的氮化镓（GaN）功率半导体芯片，命名为keteq.GaN。",
+          "summary": "SMD Semiconductor Sdn Bhd于10月6日在砂拉越国际数字经济会议（IDECS）2026开幕式上发布了砂拉越首款本土设计的氮化镓（GaN）功率半导体芯片，命名为keteq.GaN。 这标志着砂拉越在建立本土半导体设计能力和能源技术产业方面迈出重要一步，有望为电气化和电网应用提供更高效的功率电子器件，并减少对外国芯片设计的依赖。 该消息来自州政府通讯稿，未提供电压等级、效率或制造工艺等具体技术参数，也未详细说明商业可用性和生产计划。",
+          "source_type": "google_news",
+          "source_name": "Unit Komunikasi Awam Sarawak (UKAS)",
+          "published": "12月5日 06:27",
+          "score": 7.0,
+          "tags": [
+            "GaN power semiconductors",
+            "Sarawak",
+            "energy technology policy",
+            "semiconductor industry",
+            "power electronics"
+          ],
+          "background": "氮化镓（GaN）是一种宽禁带半导体材料（禁带宽度约3.4 eV），比硅能承受更高的电压和频率，因此在高效电源和充电器等功率电子领域具有吸引力。砂拉越一直通过IDECS等活动推动数字经济和半导体雄心，而SMD Semiconductor是推出该芯片的州关联公司。",
+          "references": [
+            {
+              "title": "SMD unveils first locally-designed GaN power semiconductor chip ...",
+              "url": "https://www.theborneopost.com/2026/10/06/smd-unveils-first-locally-designed-gan-power-semiconductor-chip-keteq-gan-at-idecs-2026/"
+            },
+            {
+              "title": "Unlocking Higher Power Supply Efficiency with Gallium Nitride ICs",
+              "url": "https://aichiplink.com/blog/Unlocking-Higher-Power-Supply-Efficiency-with-Gallium-Nitride-ICs_777"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "headline": "欧洲电力改革旨在削减系统成本并降低用户电费",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmVlo2bTZnX3JfR3dMZmZQc255ZDhSSE8weGFvUHFyZHgyQ0hraDlSb0IyX0hDUnJURHN1N1FrN2NtaVBRTW04NkVPb3E3RnAtVUtoQnpxSlNiYTYzbHU4YTR3NlZvVXBGOElmdDhQRWlKdm45Rnc?oc=5",
+          "tldr": "一篇新闻报道聚焦欧洲电力改革，旨在削减系统成本并降低用户电费，但该简短新闻未提供具体政策细节或新公告。",
+          "summary": "一篇新闻报道聚焦欧洲电力改革，旨在削减系统成本并降低用户电费，但该简短新闻未提供具体政策细节或新公告。 该改革意义重大，因为它可能重塑欧洲电价的设定方式，有望稳定消费者和工业用户的电费，同时支持向可再生能源转型。 欧盟2024年电力市场设计改革保留了现货市场的边际定价，但引入了长期国家支持合同（如差价合约），以减少价格波动并加速可再生能源部署。",
+          "source_type": "google_news",
+          "source_name": "新浪财经",
+          "published": "12月5日 07:00",
+          "score": 6.0,
+          "tags": [
+            "欧洲电力改革",
+            "能源政策",
+            "电费",
+            "系统成本",
+            "电力市场"
+          ],
+          "background": "欧洲批发电市场采用边际定价，即价格由满足需求所需的最后一座最昂贵电厂（通常是燃气电厂）的边际成本决定。2021-2023年能源危机暴露了该体系的弱点，法国和德国的现货价格飙升至每兆瓦时900-1000欧元，给欧盟造成超过6000亿欧元的成本。作为回应，欧盟在2024年通过了一项“双层”妥协方案，保留边际定价，但增加保护消费者和促进可再生能源的措施。",
+          "references": [
+            {
+              "title": "Marginal pricing: the key to efficient electricity markets",
+              "url": "https://www.eurelectric.org/in-detail/marginal-pricing-the-key-to-efficient-electricity-markets/"
+            },
+            {
+              "title": "Reforming the Electricity Market in Europe – European Macro ...",
+              "url": "https://empn.eu/publication/reforming-electricity-market-europe/"
+            },
+            {
+              "title": "EU Electricity Market Design Reform ( 2024 ) | Net Zero Compare",
+              "url": "https://netzerocompare.com/policies/eu-electricity-market-design-reform-eu-emdr"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "headline": "大唐发电拟定增募资80亿元加码煤电项目",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PelRxcXpuX0x6clVrX0RnNjZ3eV9Qc0ExWGRzRi1rRTVreGIxREphbDUwRkFlV0haMW0tOFRWUld0S2NmTjRFZGdDcF9aOExybnQzdVdUbktPZnhpUkZlcGtB?oc=5",
+          "tldr": "大唐发电宣布拟向特定对象非公开发行股票，募集资金总额不超过80亿元，用于四个大型煤电项目建设、补充流动资金及偿还国拨资金专项应付款。",
+          "summary": "大唐发电宣布拟向特定对象非公开发行股票，募集资金总额不超过80亿元，用于四个大型煤电项目建设、补充流动资金及偿还国拨资金专项应付款。这四个项目分别为大唐抚州电厂2×1000MW扩建工程、吕四港2×100万千瓦扩建项目、潮州电厂5-6号机组以及台州头门港2×660MW项目，目前均已开工建设。 此次定增表明，尽管中国大力推进清洁能源建设，大型国有电力企业仍为保障能源安全而持续大举投资新增煤电产能。这反映了中国煤电核准和建设回暖的整体趋势，对中国的气候目标及全球煤炭市场都具有影响。 四个项目中有三个采用百万千瓦级超超临界机组，台州头门港项目则建设两台66万千瓦机组；公司在问询函回复中表示，募投项目的电力消纳不存在重大不确定性。本次定增尚需监管审批，最终发行规模和价格将取决于市场情况。",
+          "source_type": "google_news",
+          "source_name": "中国经营网",
+          "published": "12月5日 14:20",
+          "score": 6.0,
+          "tags": [
+            "coal power",
+            "energy investment",
+            "China energy policy",
+            "power generation",
+            "corporate financing"
+          ],
+          "background": "A股市场的定向增发（定增）是向少数特定投资者非公开发行股票的再融资方式，通常需经中国证监会核准。大唐发电是中国五大国有发电集团之一，煤电仍占全国发电量的主要部分。2024年，中国核准了66.7吉瓦的新增煤电产能，并开工建设94.5吉瓦，创十年新高，能源安全考量压过了脱碳目标。",
+          "references": [
+            {
+              "title": "大 唐 发 电 募 资 80亿！ 用于6×1000MW+2×660MW...",
+              "url": "https://news.bjx.com.cn/html/20260713/1503958.shtml"
+            },
+            {
+              "title": "大 唐 发 电 披露80亿元 定 增 问询函回复 四 大 清洁 煤 电 项 目 均已开工建设",
+              "url": "https://www.163.com/dy/article/L6QIFF7S05568W0A.html"
+            },
+            {
+              "title": "China’s construction of new coal-power plants ‘reached 10 ...",
+              "url": "https://www.carbonbrief.org/chinas-construction-of-new-coal-power-plants-reached-10-year-high-in-2024"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "headline": "2060年中国终端电气化率将达到62%",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOcXkzTVY5ZXZPUlFpbXlMRUJreG40ZVF1UUNLdDd1LWE4T19oNVNvU3REd2NCbjYxaXROUm1TdXFNQW1UTkVudkRvdXpRWG9uOWlPbVMwZHNXQnlCeDZTZFliU1VlTS1SQkhUNg?oc=5",
+          "tldr": "据浙江在线报道，一份报告预测到2060年中国终端电气化率将达到62%，表明最终能源消费将显著转向电力。",
+          "summary": "据浙江在线报道，一份报告预测到2060年中国终端电气化率将达到62%，表明最终能源消费将显著转向电力。 这一预测凸显了中国能源转型中预期的深度电气化，可能重塑电力需求、电网规划和排放轨迹，影响能源政策和投资决策。 62%这一数字指的是到2060年电力在终端能源消费中的占比，但报告未提供该预测背后的部门细分或政策假设细节。",
+          "source_type": "google_news",
+          "source_name": "浙江在线",
+          "published": "12月5日 05:01",
+          "score": 6.0,
+          "tags": [
+            "energy policy",
+            "electrification",
+            "China",
+            "energy transition",
+            "forecast"
+          ],
+          "background": "终端电气化率衡量的是建筑、工业和交通等领域最终能源消费中以电力形式消耗的比例。中国目前该比率约为25-30%，提高该比率对脱碳努力至关重要，因为电力可以来自低碳能源。",
+          "references": [
+            {
+              "title": "China 's oil demand to peak before 2030 at 700 million... | S&P Global",
+              "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/120426-chinas-oil-demand-to-peak-before-2030-at-700-million-mtyear-etri"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "headline": "郴州经开区入选湖南首批国家级零碳园区培育名单",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEV3NMaThBYzNOWXF3Qks3WTJwSkdQZUhMOUVKblY2LUZVc2VxZlMyMUVRNE05czRGdzdOQ2NBbHlNR0h1NExzbHNCU1A5XzNldXVSTl9PdUM2Y29XcVRR?oc=5",
+          "tldr": "据新湖南报道，郴州经济开发区入选湖南省首批国家级零碳园区培育名单。",
+          "summary": "据新湖南报道，郴州经济开发区入选湖南省首批国家级零碳园区培育名单。此次入选使该园区成为全省少数被重点培育、以对标国家标准并最终通过国家级验收的候选园区之一。 这一认定表明，中国的零碳园区试点正从国家政策层面向省级实施层面落地，为地方工业园区提供了明确的脱碳路径。若郴州最终通过国家级验收，将有望成为湖南乃至其他内陆工业园区可复制的样板，并影响当地能源规划与产业投资决策。 培育名单属于前期准备阶段而非最终认证，园区通常需按照“一项核心指标加多项引导指标”的国家指标体系接受评估。在现有报道中，湖南尚未公开披露郴州的具体能源结构、碳排放基线以及通过国家级验收的时间表。",
+          "source_type": "google_news",
+          "source_name": "新湖南",
+          "published": "12月5日 08:13",
+          "score": 6.0,
+          "tags": [
+            "零碳园区",
+            "能源政策",
+            "湖南",
+            "工业脱碳",
+            "绿色园区"
+          ],
+          "background": "中国的零碳园区建设旨在在工业园区内集聚低碳制造、可再生能源供给和碳管理，而工业园区正是能源消耗和碳排放的主要来源。园区通常参照中国节能协会《零碳园区评价技术规范》（T/CECA-G 0344—2025）等标准，并遵循碳诊断、规划、认证三阶段路径推进。包括北京和山西大同在内的地方政府已出台各自的实施意见和评价指标，以对接国家部署。",
+          "references": [
+            {
+              "title": "news.bjx.com.cn/html/20260317/1487831.shtml",
+              "url": "https://news.bjx.com.cn/html/20260317/1487831.shtml"
+            },
+            {
+              "title": "beijing.gov.cn/hudong/gfxwjzj/zjxx/202607/P020260728565990353465....",
+              "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202607/P020260728565990353465.doc"
+            },
+            {
+              "title": "2026年零碳园区政策全面解读：框架、指标与实施路径",
+              "url": "https://zhuanlan.zhihu.com/p/1992593275895453137"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "headline": "RTE将法国2050年电力需求预测上调至8100亿千瓦时",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NbnFLM01mTFd0MGY4dnYtTVRSeEQ2OVB5VU9MWkxEV21wZUh2VndhdWdlM3RLaUxJZmlDOUQ3d1NRUWNYam5DeGVMWlVjQktRWi1vUGlpQjc?oc=5",
+          "tldr": "法国输电系统运营商RTE在其核心情景中将2050年电力需求预测上调至8100亿千瓦时，较2021年的预测值提高了25%。",
+          "summary": "法国输电系统运营商RTE在其核心情景中将2050年电力需求预测上调至8100亿千瓦时，较2021年的预测值提高了25%。这一更新是RTE《2050能源未来》研究的一部分，该研究目前提出了三个修订后的情景，旨在到2050年实现碳中和。 这一上调表明，法国的脱碳路径所需的电力将远超此前预期，对电网基础设施规划、发电容量投资和能源政策具有重大影响。这将影响公用事业公司、监管机构以及工业电力用户，他们必须适应更高的长期需求预期。 RTE将预测上调主要归因于生物质和自然碳汇的预期贡献降低，这意味着脱碳将更加依赖电力。8100亿千瓦时是核心情景，而新情景的完整范围涵盖了更高和更低的需求轨迹。",
+          "source_type": "google_news",
+          "source_name": "维度网",
+          "published": "12月5日 06:48",
+          "score": 6.0,
+          "tags": [
+            "法国",
+            "RTE",
+            "电力需求预测",
+            "能源政策",
+            "电气化"
+          ],
+          "background": "RTE（Réseau de Transport d'Électricité）是法国输电系统运营商，负责运营和维护高压电网。其《2050能源未来》研究探讨了法国到2050年实现碳中和的不同路径，分析了交通、供暖和工业电气化将如何推动电力需求。随着法国寻求减少对化石燃料的依赖，准确的长期需求预测对于规划可再生能源发电、核电和电网升级投资至关重要。",
+          "references": [
+            {
+              "title": "France’s electricity demand forecast rises to 810 TWh by 2050",
+              "url": "https://www.pv-magazine.com/2026/12/04/frances-electricity-demand-forecast-rises-to-810-twh-by-2050/"
+            },
+            {
+              "title": "RTE raises France's 2050 electricity demand outlook to 810 ...",
+              "url": "https://www.enerdata.net/publications/daily-energy-news/rte-raises-frances-2050-electricity-demand-outlook-810-twh.html"
+            },
+            {
+              "title": "Electricity demand in France is projected to rise to 810 TWh ...",
+              "url": "https://inspenet.com/en/news/electricity-demand-in-france-is-projected/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai-tech",
+      "title": "🤖 AI 科技",
+      "items": [
+        {
+          "rank": 11,
+          "headline": "Anthropic与OpenAI联合披露密码学突破并限制细节公开",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "tldr": "Anthropic与OpenAI发布联合声明，披露两家实验室的研究人员各自独立发现了保护互联网的部分密码学算法存在弱点，并已限制对这些发现的访问、加强了对最强大模型的安全防护，且不公开其方法或确切的发…",
+          "summary": "Anthropic与OpenAI发布联合声明，披露两家实验室的研究人员各自独立发现了保护互联网的部分密码学算法存在弱点，并已限制对这些发现的访问、加强了对最强大模型的安全防护，且不公开其方法或确切的发现时间线。 这是一个范式转变事件，因为两家领先的AI实验室联合承认AI辅助发现的密码学弱点，表明前沿AI可能已能实质性加速对广泛部署的加密算法的攻击，将影响政府、企业和开源生态的安全规划。 声明未披露受影响的具体算法或攻击方法，社区猜测可能将椭圆曲线安全性从N/2位降至N/3位，而此前Claude破解896位RSA挑战等AI辅助成果并未带来更快的攻击方法。",
+          "source_type": "hackernews",
+          "source_name": "aghuang",
+          "published": "12月5日 17:22",
+          "score": 9.0,
+          "tags": [
+            "cryptography",
+            "AI safety",
+            "security",
+            "industry announcement",
+            "open research"
+          ],
+          "background": "现代互联网安全依赖RSA和椭圆曲线密码（ECC）等公钥密码学，其安全性建立在整数分解和离散对数等问题难以求解的假设之上。近期AI模型的进步引发了人们对机器学习可能帮助发现这些方案数学弱点的担忧，而量子计算的前景进一步增加了压力。Anthropic与OpenAI的联合声明之所以引人注目，是因为这两家公司通常是竞争对手，很少在安全披露上协调行动。",
+          "discussion": "评论者对保密决定意见严重分歧：一些人认为保密使防御者无法做出明智的风险管理选择，另一些人则指出该突破似乎需要国家级资源，并非立即实用的攻击。还有用户指出，声明一方面引用Shafi Goldwasser关于减缓合法研究无用的观点，另一方面又限制访问，存在明显矛盾；有人引用djb的观察称椭圆曲线破解可以在不公开攻击方法的情况下得到认证。",
+          "references": [
+            {
+              "title": "Are AI models putting cryptography at risk?",
+              "url": "https://www.economist.com/science-and-technology/2026/12/01/are-ai-models-putting-cryptography-at-risk"
+            },
+            {
+              "title": "Anthropic's AI makes cryptography breakthrough — with... | LinkedIn",
+              "url": "https://www.linkedin.com/news/story/anthropics-ai-makes-cryptography-breakthrough-with-caveats-7834972/"
+            },
+            {
+              "title": "Bitcoin’s cryptography risks explained for the quantum, AI era",
+              "url": "https://tech.yahoo.com/science/articles/bitcoin-cryptography-risks-explained-quantum-040842312.html"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50775641"
+        },
+        {
+          "rank": 12,
+          "headline": "调查揭露10万美元的Hacker News点赞市场",
+          "url": "https://tornikeo.com/your-attention-costs-100k/",
+          "tldr": "一篇发表在tornikeo.com上的调查揭露了在Hacker News等平台上以10万美元出售关注度和点赞的服务，详细描述了付费互动市场的运作机制。",
+          "summary": "一篇发表在tornikeo.com上的调查揭露了在Hacker News等平台上以10万美元出售关注度和点赞的服务，详细描述了付费互动市场的运作机制。该文章在Hacker News上引发了447条评论的讨论，其中包括一位确认此类服务有效性的初创公司CEO。 这项调查凸显了在线讨论日益商业化的现象，并引发了对科技平台上互动真实性的担忧，可能削弱人们对Hacker News等社区驱动网站的信任。它还揭示了更广泛的注意力经济以及初创公司为获得曝光而使用的策略。 文章详细介绍了营销机构如何收取约10万美元来在Hacker News上策划点赞和关注，一位CEO指出这是注册量第二成功的营销渠道。讨论还涉及权益证明信号、平台抗操纵性以及像Jev这样的初创公司的自然增长与人为策划的增长。",
+          "source_type": "hackernews",
+          "source_name": "tornikeo",
+          "published": "12月5日 10:41",
+          "score": 8.0,
+          "tags": [
+            "attention economy",
+            "marketing manipulation",
+            "Hacker News",
+            "AI startups",
+            "platform integrity"
+          ],
+          "background": "Hacker News是一个流行的科技论坛，内容排名由点赞数和时效性决定，使其成为获得曝光的有价值平台。注意力经济指的是人类注意力成为稀缺商品的市场，出售互动服务应运而生以利用这一点。平台采用投票环检测和反操纵措施来维护诚信。",
+          "discussion": "评论者争论支付10万美元是否能作为“权益证明”来表明真正的投资，一些人认为这可能过滤掉低质量的AI生成项目。一位初创公司CEO确认了此类服务在客户获取方面的有效性，而其他人则对像Jev这样的初创公司背后的人为策划营销表示不安。",
+          "references": [
+            {
+              "title": "What you’re asking about is referred to as “ voting ring ...” | Hacker News",
+              "url": "https://news.ycombinator.com/item?id=39232789"
+            },
+            {
+              "title": "The voting ring detector is in need of a serious... | Hacker News",
+              "url": "https://news.ycombinator.com/item?id=15508342"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50772169"
+        },
+        {
+          "rank": 13,
+          "headline": "OpenSSH 将默认密钥类型切换为 ECDSA NISTP384",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "tldr": "Damien Miller 于 2026 年 12 月 3 日提交的一项变更将 ssh-keygen 的默认密钥类型从 Ed25519 改为 NIST P-384 曲线上的 ECDSA，并将 ECDS…",
+          "summary": "Damien Miller 于 2026 年 12 月 3 日提交的一项变更将 ssh-keygen 的默认密钥类型从 Ed25519 改为 NIST P-384 曲线上的 ECDSA，并将 ECDSA 默认密钥长度从 256 位提升到 384 位。该变更目前位于 OpenSSH 开发树中，尚未进入任何正式版本，最新版本仍为 10.6p2。 OpenSSH 无处不在，因此更改默认密钥类型会影响用户、CI 运行器以及未指定 -t 运行 ssh-keygen 的教程所生成的每一个新密钥。这一转变还表明 OpenSSH 正朝着 NIST 标准化曲线和后量子就绪方向迈进，因为紧接着的下一个提交就增加了复合 ML-DSA 87/ECDSA P-384 支持。 该提交仅修改了 ssh-keygen.c 中的三行代码：一个修订标记和两个默认值更改（密钥类型从 Ed25519 改为 ECDSA，ECDSA 长度从 256 位改为 384 位）。P-384 被纳入 NSA 的商业国家安全算法套件（CNSA），提供 192 位安全强度，而 Curve448 可提供更大的 224 位安全余量，但支持范围较窄。",
+          "source_type": "hackernews",
+          "source_name": "throw0101d",
+          "published": "12月5日 12:51",
+          "score": 8.0,
+          "tags": [
+            "OpenSSH",
+            "cryptography",
+            "security",
+            "ECDSA",
+            "post-quantum"
+          ],
+          "background": "OpenSSH 是 SSH 协议最广泛使用的实现，用于安全的远程登录和文件传输。ssh-keygen 负责生成用户密钥和主机密钥，其默认密钥类型在近期版本中一直是 Ed25519（一种现代爱德华兹曲线签名方案）。ECDSA 是椭圆曲线数字签名算法，NIST P-384（secp384r1）是由 NIST 标准化的 384 位曲线，NSA 的 CNSA 套件要求政府和高级别 PKI 使用该曲线。",
+          "discussion": "评论者指出，下一个提交根据 IETF 草案增加了复合 ML-DSA 87/ECDSA P-384 支持，将这一变更与后量子迁移联系起来。其他人则质疑为何不优先选择 Curve448（其安全余量更大且与 NSA 无关），并提出比特币因公钥暴露而面临量子攻击风险，以及过渡期间能否同时运行多种主机密钥长度的问题。",
+          "references": [
+            {
+              "title": "OpenSSH commit switches the default ssh-keygen key to ECDSA P ...",
+              "url": "https://www.pk-sharma.com/briefing/openssh-switches-default-ssh-keygen-key-type-to-ecdsa-p384"
+            },
+            {
+              "title": "OpenSSH Switches Its Default SSH Key to ECDSA P-384",
+              "url": "https://sesamedisk.com/openssh-default-ssh-key-ecdsa-p384/"
+            },
+            {
+              "title": "P-384 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/P-384"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50772977"
+        },
+        {
+          "rank": 14,
+          "headline": "P-256椭圆曲线密码学可能已被攻破",
+          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+          "tldr": "一篇题为“Yes, P-256 is probably cooked”的博客文章探讨了P-256椭圆曲线可能被削弱的证据，而随着有报道称Google和Mozilla在猜测存在密码学弱点的情况下正弃用P…",
+          "summary": "一篇题为“Yes, P-256 is probably cooked”的博客文章探讨了P-256椭圆曲线可能被削弱的证据，而随着有报道称Google和Mozilla在猜测存在密码学弱点的情况下正弃用P-256，相关讨论进一步升温。 P-256是TLS、代码签名和政府系统中最广泛部署的椭圆曲线之一，因此任何可信的削弱都将迫使大规模迁移，并可能使今天加密或签名的数据在未来被解密。 疑似破解似乎特定于椭圆曲线而非RSA，因为RSA-2048在传统用途中仍被认为可接受，而攻击的确切性质——是理论弱点还是实际利用——仍不清楚。",
+          "source_type": "hackernews",
+          "source_name": "int08h",
+          "published": "12月5日 17:37",
+          "score": 8.0,
+          "tags": [
+            "cryptography",
+            "security",
+            "elliptic curves",
+            "P-256",
+            "encryption"
+          ],
+          "background": "椭圆曲线密码学（ECC）是一种公钥方法，能以小得多的密钥提供与RSA同等的安全性，而P-256（又称secp256r1）是NIST标准化的曲线，广泛用于TLS和数字签名。ECC被攻破将令人意外，因为它不一定影响依赖不同数学问题的RSA。",
+          "discussion": "评论者争论这是否是特定于椭圆曲线的“小b”破解，一些人推测存在需要进一步优化的理论攻击，另一些人则警告捕获的加密数据可能在可预见的未来被解密。一些人对最近的硬件购买表示后悔，并对依赖128位安全性表示怀疑。",
+          "references": [
+            {
+              "title": "Elliptic-curve cryptography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+            },
+            {
+              "title": "Google, Mozilla kicking out P-256 in wake of mystery ...",
+              "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50775795"
+        },
+        {
+          "rank": 15,
+          "headline": "博客将 Sutton 的“苦涩教训”应用于智能体记忆设计",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "tldr": "Hatchery 上的一篇博客文章主张，智能体记忆系统应遵循“苦涩教训”，优先选择可扩展的学习方法，而非手工设计的记忆流水线。",
+          "summary": "Hatchery 上的一篇博客文章主张，智能体记忆系统应遵循“苦涩教训”，优先选择可扩展的学习方法，而非手工设计的记忆流水线。该文章在 Hacker News 上引发了 134 分、43 条评论的讨论，从业者分享了实际失败案例和设计权衡。 智能体记忆是 AI 中热门但尚未解决的问题，应用 Sutton 的框架表明，当前手工设计的记忆架构最终可能被随计算规模扩展的通用方法所超越。这可能影响开发者设计 LLM 智能体长期记忆的方式，将重点转向可学习、可扩展的方法。 讨论强调了具体的失败模式：简单的记忆系统会从描述不充分的陈述中过度泛化，当用户尝试未来冲突操作时，智能体会“律师式”地反驳过去的陈述。从业者还分享了使用 SQL 数据库处理 Claude 对话记录等实践方案，并讨论了云共享可编辑记忆、情景记忆到直觉的蒸馏等架构。",
+          "source_type": "hackernews",
+          "source_name": "tosh",
+          "published": "12月6日 00:06",
+          "score": 7.0,
+          "tags": [
+            "agent-memory",
+            "LLM-agents",
+            "bitter-lesson",
+            "AI-architecture",
+            "context-management"
+          ],
+          "background": "“苦涩教训”是 Richard Sutton 在 2019 年提出的一篇论文，指出利用计算的通用 AI 方法最终会超越基于领域特定人类知识的方法。智能体记忆是指让基于 LLM 的智能体跨会话存储、检索和使用信息以支持长周期任务的机制。当前的记忆系统通常依赖手工设计的流水线来提取和组织事实，博客认为这些方法可能被可扩展的学习所取代。",
+          "discussion": "评论者普遍认为简单的记忆系统在实践中会失败，有人指出智能体会过度泛化并“律师式”地反驳过去的陈述。其他人分享了使用 SQL 数据库处理对话记录和云共享可编辑记忆等方案，而一些人认为当前方法仍缺乏人类般将情景记忆巩固为直觉的能力。",
+          "references": [
+            {
+              "title": "Bitter lesson",
+              "url": "https://en.wikipedia.org/wiki/Bitter_lesson"
+            },
+            {
+              "title": "The Bitter Lesson - incompleteideas.net",
+              "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+            },
+            {
+              "title": "[2502.12110] A-MEM: Agentic Memory for LLM Agents - arXiv.org Top Stories [2404.13501] A Survey on the Memory Mechanism of Large ... Agent Memory: Building Memory-Aware Agents - deeplearning.ai The New Reality of Agent Memory: The Complete Guide (2026) The 6 Best AI Agent Memory Frameworks You Should Try in 2026 Memory for agents",
+              "url": "https://arxiv.org/abs/2502.12110"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50779419"
+        },
+        {
+          "rank": 16,
+          "headline": "博主用Claude控制百元无人机，引发自主性商品化讨论",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "tldr": "Oleksandr Gorpynich 的一篇博客文章描述了给 Claude 一架价值 100 美元的无人机并下达指令，展示了大型语言模型能够实现低成本的自主行为。",
+          "summary": "Oleksandr Gorpynich 的一篇博客文章描述了给 Claude 一架价值 100 美元的无人机并下达指令，展示了大型语言模型能够实现低成本的自主行为。该文章在 Hacker News 上引发关注，评论者将其与十年前的 DARPA 挑战赛相比较，并指出 LLM 正开始将复杂的自主性技术栈商品化。 这表明 LLM 可以降低自主机器人的准入门槛，可能颠覆一个初创公司曾需融资 1 亿美元才能构建类似自主性技术栈的行业。它标志着向更易获取、软件驱动的自主性转变，可能影响机器人初创公司、国防承包商和爱好者。 该博客文章未提供令牌使用量或延迟等技术细节，而评论者对此表示感兴趣。该方法可能涉及通过 API 将视频帧或传感器数据发送给 Claude 进行实时决策，但在设备上运行此类模型的可行性仍是一个未解的问题。",
+          "source_type": "hackernews",
+          "source_name": "oleksg",
+          "published": "12月5日 23:13",
+          "score": 7.0,
+          "tags": [
+            "LLM",
+            "robotics",
+            "drone",
+            "autonomy",
+            "low-cost"
+          ],
+          "background": "像 Claude 这样的大型语言模型正越来越多地被探索用于机器人控制，它们可以将自然语言指令转化为可执行的命令。历史上，自主无人机导航需要经过多年开发的专用感知和规划算法，通常由 DARPA 地下挑战赛等大型国防研究项目资助。包括 Anthropic 在内的近期研究表明，LLM 可以执行适度的操作和导航任务，这暗示了低成本机器人的新范式。",
+          "discussion": "评论者将其与 DARPA 地下挑战赛相提并论，并指出曾经需要 1 亿美元初创公司才能实现的能力，现在只需将视频流接入 Claude 即可原型化。一些人询问了令牌使用量和延迟，还有人提出优化飞行控制器以在设备上运行精简模型的想法。",
+          "references": [
+            {
+              "title": "How Claude performs on robotics tasks \\ Anthropic",
+              "url": "https://www.anthropic.com/research/claude-plays-robotics"
+            },
+            {
+              "title": "Controlling Robots with an LLM: Claude + ROS 2 via ROSA",
+              "url": "https://briandeegan82.github.io/intelligent_robotics.github.io/library/tools/robotics/2026/07/31/llm-robot-control/"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50778976"
+        },
+        {
+          "rank": 17,
+          "headline": "DKIM于2007年推出恰逢Debian OpenSSL漏洞，导致弱密钥沿用至今",
+          "url": "https://dreamstation.systems/personal/dkimdebian.html",
+          "tldr": "一篇博客文章指出，DKIM于2007年标准化，恰在2008年Debian OpenSSL漏洞（CVE-2008-0166）被发现之前，导致许多在Debian系统上生成的早期DKIM密钥弱且可预测。",
+          "summary": "一篇博客文章指出，DKIM于2007年标准化，恰在2008年Debian OpenSSL漏洞（CVE-2008-0166）被发现之前，导致许多在Debian系统上生成的早期DKIM密钥弱且可预测。最近的扫描显示，Tranco排名前100万的域名中仍有96个发布了受此漏洞影响的DKIM密钥。 这很重要，因为弱DKIM密钥允许攻击者为受影响域名伪造电子邮件签名，破坏电子邮件认证的信任，并可能助长网络钓鱼和垃圾邮件。它突显了供应链漏洞的长期影响以及密钥轮换的重要性。 Debian OpenSSL漏洞将生成的密钥熵减少到可预测的集合，使其可被枚举；尽管2024年已披露，许多主机仍在使用受影响的密钥。badkeys项目已生成预计算的弱密钥列表以帮助检测此类密钥。",
+          "source_type": "hackernews",
+          "source_name": "robinpie",
+          "published": "12月5日 19:12",
+          "score": 7.0,
+          "tags": [
+            "DKIM",
+            "email security",
+            "Debian OpenSSL vulnerability",
+            "cryptography",
+            "CVE-2008-0166"
+          ],
+          "background": "DKIM（域名密钥识别邮件）是一种电子邮件认证方法，使用加密签名来验证邮件是否由声称的域名发送。CVE-2008-0166是Debian的OpenSSL包中的一个漏洞，使随机数生成器可预测，影响了2006年至2008年间生成的密钥。许多早期DKIM采用者在此期间在Debian服务器上生成密钥，从而继承了该漏洞。",
+          "discussion": "badkeys的作者Hanno Böck确认，即使在2024年披露之后，许多受影响的主机仍然存在，并链接了他2024年的分析。其他评论者分享了关于DKIM密钥长度限制的经验，并建议忽略坏密钥或更新规范。",
+          "references": [
+            {
+              "title": "DKIM was introduced at a very unlucky time; or, happy 20 ...",
+              "url": "https://dreamstation.systems/personal/dkimdebian.html"
+            },
+            {
+              "title": "96 Domains Reportedly Use Weak DKIM Keys Linked to Debian ...",
+              "url": "https://news.linxi.com.au/news/96-domains-still-publish-dkim-keys-linked-to-debian-openssl-flaw"
+            },
+            {
+              "title": "DKIM - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50776787"
+        },
+        {
+          "rank": 18,
+          "headline": "OpenBridge：基于Lit构建的工业UI新开放标准",
+          "url": "https://www.openbridge.no/",
+          "tldr": "OpenBridge 作为工业用户界面的新开放标准正式推出，提供了基于 Lit Web 组件库构建的开源设计工具包和组件系统。",
+          "summary": "OpenBridge 作为工业用户界面的新开放标准正式推出，提供了基于 Lit Web 组件库构建的开源设计工具包和组件系统。它旨在为海事和制造业等工业领域的控制系统标准化 UI 组件。 这很重要，因为工业控制系统通常面临用户界面碎片化和不一致的问题，而共享的开放标准可以提高多个行业的可用性、安全性和效率。它也顺应了军事、太空和控制领域设计系统日益增长的趋势，效仿 SpaceX 和美国太空军等案例。 OpenBridge 基于 Lit（一个轻量级的 Web 组件库）构建，并提供 Figma 文件和 Storybook 示例等设计资源。然而，社区反馈指出它目前缺乏全面的实时演示，且移动端体验较差，表明它仍不成熟。",
+          "source_type": "hackernews",
+          "source_name": "starkparker",
+          "published": "12月5日 21:31",
+          "score": 6.0,
+          "tags": [
+            "design systems",
+            "industrial UI",
+            "Lit",
+            "open standards",
+            "HMI"
+          ],
+          "background": "工业用户界面通常称为人机界面（HMI），是操作员用来监控和管理机械与流程的屏幕和控件。这些界面通常为每个系统定制开发，导致不一致性和可用性挑战。OpenBridge 旨在通过提供共享的设计系统来解决这个问题，类似于 Material Design 或苹果人机界面指南标准化应用设计的方式。Lit 是一个用于构建可跨框架工作的可复用 Web 组件的现代库。",
+          "discussion": "评论者普遍看到了开放工业 UI 标准的潜在价值，但批评 OpenBridge 目前的执行情况，尤其是其糟糕的移动端体验和过度依赖 Figma 作为主要资源。一些人强调了标准化交互状态和对比度规则的好处，而另一些人则指出缺乏综合演示页面，并质疑它到底有多“开放”。",
+          "references": [
+            {
+              "title": "OpenBridge | Industrial User Interface design system",
+              "url": "https://www.openbridge.no/"
+            },
+            {
+              "title": "Lit",
+              "url": "https://lit.dev/"
+            },
+            {
+              "title": "About OpenBridge | Explore maritime UI standards — OpenBridge",
+              "url": "https://azalea-iris-ae2b.squarespace.com/about-openbridge"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50778049"
+        },
+        {
+          "rank": 19,
+          "headline": "Mistral将Le Chat更名为Vibe，推出面向大型代码库的编程代理",
+          "url": "https://mistral.ai/products/vibe/",
+          "tldr": "Mistral将其Le Chat助手更名为Vibe，并将其定位为面向工作和代码的统一AI代理，其中包括一个旨在理解整个代码库的编程代理，覆盖终端、IDE、网页和移动端。",
+          "summary": "Mistral将其Le Chat助手更名为Vibe，并将其定位为面向工作和代码的统一AI代理，其中包括一个旨在理解整个代码库的编程代理，覆盖终端、IDE、网页和移动端。Vibe编程代理以VS Code扩展和终端形式提供，可使用Mistral自有模型以及GLM、DeepSeek等第三方模型，所有这些模型都托管在Mistral的欧洲服务器上。 此举使Mistral更直接地进入拥挤的AI编程代理市场，与Claude Code和OpenAI Codex等工具竞争，同时强调欧洲托管和数据主权作为差异化优势。它可能吸引那些希望使用强大编程助手而不依赖美国AI提供商的欧洲开发者和组织。 Vibe可在网页、移动端、代码编辑器和终端中使用，现有的Le Chat对话、设置和计划将延续到新品牌。该编程代理支持托管在欧洲的多种模型，包括Mistral自有模型以及GLM和DeepSeek，为用户提供了模型选择的灵活性。",
+          "source_type": "hackernews",
+          "source_name": "doener",
+          "published": "12月5日 15:38",
+          "score": 6.0,
+          "tags": [
+            "Mistral",
+            "AI coding agents",
+            "developer tools",
+            "LLM",
+            "data sovereignty"
+          ],
+          "background": "Mistral AI是一家法国AI公司，以其开放权重的语言模型和Le Chat聊天机器人而闻名，后者被定位为ChatGPT和Google Gemini的欧洲替代品。AI编程代理是能够自主检查代码库、编辑文件、运行命令并协助开发任务的工具，Anthropic的Claude Code是一个突出例子。数据主权是指将数据置于本地管辖和控制之下，这是欧洲组织关注的关键问题。",
+          "discussion": "评论者将Vibe与Claude Code进行比较，一些人认为Mistral的代理更快但在深度研究上不够彻底，另一些人指出它对于标准开发已经足够好。几位用户强调了欧洲托管和独立于美国提供商的吸引力，而一些人批评品牌更名令人困惑，产品信息不透明。",
+          "references": [
+            {
+              "title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+              "url": "https://mistral.ai/products/vibe/"
+            },
+            {
+              "title": "Vibe | Mistral documentation",
+              "url": "https://docs.mistral.ai/vibe"
+            },
+            {
+              "title": "Claude Code Alternatives (2026): 6 AI Coding Agents Compared",
+              "url": "https://awesomeclaude.ai/claude-code-alternatives"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50774578"
+        },
+        {
+          "rank": 20,
+          "headline": "博客呼吁打造可行的第三大移动操作系统以打破iOS-Android双头垄断",
+          "url": "https://blog.ovalerio.net/archives/3359",
+          "tldr": "ovaleiro.net上的一篇博客文章主张需要可行的第三大移动操作系统来挑战iOS-Android双头垄断，在Hacker News上引发了101条评论的辩论。",
+          "summary": "ovaleiro.net上的一篇博客文章主张需要可行的第三大移动操作系统来挑战iOS-Android双头垄断，在Hacker News上引发了101条评论的辩论。讨论涵盖硬件整合、监管俘获以及JollaOS和HarmonyOS等现有替代方案。 iOS和Android的主导地位塑造了应用分发、开发者经济和平台政策，因此一个可信的第三选项可能增加竞争并减少守门行为。这场辩论凸显了监管和技术壁垒如何巩固现状，影响开发者、原始设备制造商和消费者。 评论者指出，第三大操作系统可能需要垂直整合——即硬件和软件一起设计——并且JollaOS和HarmonyOS等现有替代方案已经存在，但缺乏广泛的硬件支持和开发者采用。在没有用户的情况下吸引开发者的先有鸡还是先有蛋问题被认为是一个主要障碍。",
+          "source_type": "hackernews",
+          "source_name": "brazukadev",
+          "published": "12月5日 19:30",
+          "score": 6.0,
+          "tags": [
+            "mobile OS",
+            "platform competition",
+            "regulatory capture",
+            "vertical integration",
+            "open source"
+          ],
+          "background": "移动操作系统是平台，需要双边采用：用户选择设备，开发者为用户最多的平台构建应用。iOS和Android合计占智能手机出货量的几乎全部，使新进入者难以达到临界规模。监管俘获是指监管者最终服务于其所监管行业的利益，批评者认为这有助于现有企业维持控制。",
+          "discussion": "评论者意见分歧：一些人认为第三大操作系统必须与硬件垂直整合（Danox），而另一些人认为监管俘获是核心问题，并指出JollaOS和HarmonyOS等现有替代方案（vkaku）。怀疑者表示开发者不会支持没有用户的利基平台（thefourthchime），其他人则强调需要具有硬件驱动支持的开源Linux操作系统（PaulKeeble、Kristopher1337）。",
+          "references": [
+            {
+              "title": "Regulatory capture - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Regulatory_capture"
+            },
+            {
+              "title": "10 Major Mobile App Development Challenges in 2026",
+              "url": "https://www.brilworks.com/blog/biggest-mobile-app-development-challenges/"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=50776982"
+        }
+      ]
+    },
+    {
+      "key": "big-tech",
+      "title": "🏢 大厂要闻",
+      "items": [
+        {
+          "rank": 21,
+          "headline": "OpenAI与Anthropic罕见联合声明：AI发现密码学弱点，呼吁提前启用抗量子加密",
+          "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+          "tldr": "OpenAI与Anthropic联合宣布，两家公司的研究人员在测试未发布的AI模型时，各自独立发现了保护互联网的部分密码学算法存在弱点。",
+          "summary": "OpenAI与Anthropic联合宣布，两家公司的研究人员在测试未发布的AI模型时，各自独立发现了保护互联网的部分密码学算法存在弱点。两家公司表示这些弱点暂不构成直接威胁，但正加速推动抗量子安全方案的采用。 两家激烈竞争的公司罕见联手，表明AI驱动的密码分析已成为严重到需要全行业协调的风险。这可能促使各组织比原计划更早迁移到后量子密码学，影响所有依赖当前公钥基础设施的用户。 这些弱点是在对未发布的前沿模型进行内部测试时发现的，两家公司强调相关发现暂不构成直接威胁。此前NIST已于2024年发布了首批三项后量子密码学标准，为迁移提供了目标方案。",
+          "source_type": "rss",
+          "source_name": "爱范儿",
+          "published": "12月5日 23:42",
+          "score": 8.0,
+          "tags": [
+            "AI security",
+            "cryptography",
+            "OpenAI",
+            "Anthropic",
+            "post-quantum"
+          ],
+          "background": "后量子密码学（PQC）是指设计用于抵御经典计算机和未来量子计算机攻击的算法。目前广泛使用的公钥算法大多依赖整数分解和离散对数等数学难题，而足够强大的量子计算机运行Shor算法即可破解这些问题。由于密码基础设施的迁移需要数年时间，密码学家已在为当前算法失效的“Q-Day”做准备。",
+          "references": [
+            {
+              "title": "Post-quantum cryptography - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+            },
+            {
+              "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses ...",
+              "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/"
+            },
+            {
+              "title": "Discovering cryptographic weaknesses with Claude \\ Anthropic",
+              "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+            }
+          ]
+        },
+        {
+          "rank": 22,
+          "headline": "Anthropic 与 OpenAI 联合声明：未发布模型发现加密算法漏洞",
+          "url": "http://www.geekpark.net/news/374941",
+          "tldr": "12 月 5 日，Anthropic 和 OpenAI 联合宣布，其研究人员在测试尚未发布的模型时，发现了用于保护互联网加密的底层数学算法中存在漏洞。",
+          "summary": "12 月 5 日，Anthropic 和 OpenAI 联合宣布，其研究人员在测试尚未发布的模型时，发现了用于保护互联网加密的底层数学算法中存在漏洞。他们已向美国政府报告这些问题，并强烈支持加快向后量子密码学迁移。 这是 AI 驱动安全研究的一个重要时刻，前沿 AI 模型正被用于发现长期存在的密码学弱点，可能加速全球对后量子标准的采用。两家领先 AI 实验室的联合立场可能促使政府和行业优先迁移出存在漏洞的算法。 这些漏洞存在于底层数学算法中，且一直存在，但不影响 NIST 的后量子标准，也不会对公众构成直接威胁。两家公司指出，这些发现与 Anthropic 最近的格密码学研究无关，美国政府在 12 月 2 日的公告中也提到了这些发现。",
+          "source_type": "rss",
+          "source_name": "极客公园",
+          "published": "12月6日 00:38",
+          "score": 8.0,
+          "tags": [
+            "AI",
+            "Cryptography",
+            "Post-Quantum",
+            "OpenAI",
+            "Anthropic"
+          ],
+          "background": "后量子密码学是指设计用于抵御经典计算机和量子计算机攻击的密码算法。NIST 自 2016 年起开展标准化进程，已发布三项后量子标准，包括基于格等不同数学问题的 ML-KEM 和 ML-DSA。与理论上可被量子计算机上的 Shor 算法破解的 RSA 或椭圆曲线系统不同，格密码学被认为能够抵抗量子攻击。",
+          "references": [
+            {
+              "title": "Post - quantum cryptography | NIST",
+              "url": "https://www.nist.gov/pqc"
+            },
+            {
+              "title": "Lattice-based cryptography",
+              "url": "https://en.wikipedia.org/wiki/Lattice-based_cryptography"
+            }
+          ]
+        },
+        {
+          "rank": 23,
+          "headline": "亚马逊云科技在 re:Invent 2026 上围绕 Agent 重构全栈技术",
+          "url": "http://www.geekpark.net/news/374937",
+          "tldr": "在 re:Invent 2026 上，亚马逊云科技宣布对其整个技术栈进行全面重构，涵盖开发工具、数据库、模型推理、自研芯片和安全治理，旨在将 AI Agent 作为核心服务对象。",
+          "summary": "在 re:Invent 2026 上，亚马逊云科技宣布对其整个技术栈进行全面重构，涵盖开发工具、数据库、模型推理、自研芯片和安全治理，旨在将 AI Agent 作为核心服务对象。重要发布包括用于多 Agent 软件开发的 Kiro Crew、AI 辅助代码审查的 Project C2、Agent 开发与隔离的 Strands harness 和 Strands Box，以及简化应用部署的 Amplify。 这一战略转向标志着云计算巨头的重大变革，通过从以人为中心的工具转向以 Agent 为中心的基础设施，可能重新定义软件开发范式。它有望大幅加速软件生产，并改变开发人员、数据系统和企业在这一 AI 时代的运作方式。 Kiro Crew 使开发者能够编排一支拥有共享记忆和技能的专用 Agent 团队，而 Project C2 将 Agentic AI 与自动化推理相结合，已在 22 个开源项目中发现超过 800 个 Bug。Strands harness 相比其他框架将 Token 开销降低了 28%，Strands Box 则为 Agent 执行提供操作系统级隔离。",
+          "source_type": "rss",
+          "source_name": "极客公园",
+          "published": "12月5日 08:44",
+          "score": 8.0,
+          "tags": [
+            "AWS",
+            "Agent",
+            "云计算",
+            "re:Invent",
+            "技术战略"
+          ],
+          "background": "亚马逊云科技于 2006 年推出 Amazon S3 和随后的 Amazon EC2，开创了云计算时代，使开发者无需自建数据中心即可通过 API 获取存储和计算资源。过去二十年，云服务主要服务于人类开发者和应用程序，但 AI Agent（能够自主规划和执行任务的软件实体）的兴起正推动新的架构变革。re:Invent 是亚马逊云科技年度旗舰大会，2026 年的会议重点强调了 Agent 原生基础设施。",
+          "references": [
+            {
+              "title": "我们的起源 - aws.amazon.com",
+              "url": "https://aws.amazon.com/cn/about-aws/our-origins/"
+            },
+            {
+              "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news ...",
+              "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+            },
+            {
+              "title": "当 Agent 成为云端“头号客户”， AWS全栈向智能体原生涅槃———AWS re:In...",
+              "url": "http://www.cbinews.com/cloud/7c9go1"
+            }
+          ]
+        },
+        {
+          "rank": 24,
+          "headline": "英伟达因出口管制延期提交10-Q，特朗普推1.5万亿美元国防AI预算",
+          "url": "https://www.tmtpost.com/8230339.html",
+          "tldr": "英伟达周五确认将延期提交季度10-Q报告，称在CEO黄仁勋相关近期事件后存在一系列“重大缺陷”，同时黄仁勋亲自主导对50至100个投资与并购标的的年度审查。",
+          "summary": "英伟达周五确认将延期提交季度10-Q报告，称在CEO黄仁勋相关近期事件后存在一系列“重大缺陷”，同时黄仁勋亲自主导对50至100个投资与并购标的的年度审查。另外，特朗普总统正推动1.5万亿美元国防预算，押注AI芯片与国内供应链，同时对英伟达保留调查裁量权。 此次延期提交财报引发了对这家全球市值最高芯片公司治理与信息披露的担忧，可能在美国出口管制重塑其中国业务之际动摇投资者信心。特朗普的国防预算则意味着政府将成为AI芯片和国内半导体供应链的巨大需求驱动力，这可能利好英伟达及其同行，但也使它们更深地卷入政策与监管风险。 英伟达本应在周五前按时提交10-Q或申请延期，公司称存在与CEO黄仁勋近期事件相关的“重大缺陷”；报道还指出公司正在调查与前销售主管的关系。1.5万亿美元指的是特朗普2027财年国防预算请求，其中包含新的“总统优先事项”类别，约7500亿美元 earmarked 用于“金穹”导弹防御系统和无人机等项目。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月6日 01:47",
+          "score": 7.0,
+          "tags": [
+            "Nvidia",
+            "AI chips",
+            "export controls",
+            "US defense budget",
+            "tech regulation"
+          ],
+          "background": "10-Q是上市公司必须向美国证券交易委员会（SEC）提交的季度财务报告，用于向投资者更新财务状况和运营情况；错过截止日期可能引发监管审查和股价下跌。“重大缺陷”是指必须向投资者披露的内部财务控制方面的重大不足。美国对英伟达Blackwell和H200等先进AI芯片的出口管制限制了对华销售，促使英伟达扩大合规项目，同时也提振了华为等竞争对手。",
+          "references": [
+            {
+              "title": "Nvidia ’s stock falls further as 10 - Q filing is delayed ... - MarketWatch",
+              "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+            },
+            {
+              "title": "NVIDIA Announces Expanded National Security and Export ...",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+            },
+            {
+              "title": "Pentagon officials lay out Donald Trump's $1.5 trillion ...",
+              "url": "https://thehill.com/policy/defense/5841366-defense-department-2027-budget-request-golden-dome-drones-troops/"
+            }
+          ]
+        },
+        {
+          "rank": 25,
+          "headline": "从反垄断到表忠心：六场听证会勾勒硅谷28年权力变迁",
+          "url": "https://www.tmtpost.com/8229054.html",
+          "tldr": "钛媒体发布的一篇回顾性分析文章梳理了28年间的六场国会听证会，记录了硅谷与华盛顿的关系如何从反垄断审查转向表忠心。",
+          "summary": "钛媒体发布的一篇回顾性分析文章梳理了28年间的六场国会听证会，记录了硅谷与华盛顿的关系如何从反垄断审查转向表忠心。文章将这些听证会视为一部科技权力交接史。 这种长期视角有助于行业观察者理解影响大型科技公司的监管和政治动态，表明当前的审查是更广泛历史模式的一部分，而非孤立事件。它凸显了近三十年来硅谷与政府之间权力平衡的演变。 该分析涵盖了从20世纪90年代末到2020年代的听证会，包括2020年那场具有里程碑意义的反垄断听证会，亚马逊、苹果、Facebook和谷歌的CEO均出席作证。文章指出，国会听证会往往更注重政治作秀而非事实调查，五分钟的质询规则限制了实质性探讨。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月6日 01:39",
+          "score": 7.0,
+          "tags": [
+            "Silicon Valley",
+            "tech regulation",
+            "antitrust",
+            "congressional hearings",
+            "tech history"
+          ],
+          "background": "国会听证会是立法者公开质询科技高管关于市场支配地位、隐私等问题的重要机制。过去28年间，硅谷从初创企业聚集地成长为占据主导地位的平台巨头，引发越来越多的监管关注。从反垄断关切到忠诚度测试的转变，反映了政治优先事项的变化以及科技行业与政府关系的演变。",
+          "references": [
+            {
+              "title": "A historic antitrust hearing in Congress has put big... | The Guardian",
+              "url": "https://www.theguardian.com/commentisfree/2020/jul/31/big-tech-house-historic-antitrust-hearing-times-have-changed"
+            },
+            {
+              "title": "Tech titans hammered by Congress in historic antitrust hearing",
+              "url": "https://www.cnet.com/tech/tech-industry/tech-titans-hammered-by-congress-in-historic-antitrust-hearing/"
+            },
+            {
+              "title": "Silicon Valley's Shifting Politics—and The One ... - Forbes",
+              "url": "https://www.forbes.com/sites/timbajarin/2025/05/20/silicon-valleys-shifting-politics-and-the-one-thing-uniting-them/"
+            }
+          ]
+        },
+        {
+          "rank": 26,
+          "headline": "关店潮后，超市从租金模式转向商品价值模式",
+          "url": "https://www.tmtpost.com/8230211.html",
+          "tldr": "经过三年的行业出清和关店潮，中国超市正通过从场地租金生意转向商品价值生意的结构性转变实现复苏。",
+          "summary": "经过三年的行业出清和关店潮，中国超市正通过从场地租金生意转向商品价值生意的结构性转变实现复苏。会员店、硬折扣店、生鲜熟食店和平台店等不同业态各自找到可行路径，使复苏呈现结构性而非普涨态势。 这一转变标志着超市创造价值的方式发生根本变化，从充当货架空间的“房东”转向真正的商品精选和供应链效率。这不仅影响零售商，也影响商业地产，招商策略须从看面积转向看商品力。 文章识别出四种可行的业态：会员店（如山姆会员店、Costco）、硬折扣店、生鲜熟食店和平台店。文章指出，复苏并非所有超市普遍回暖，而是集中在那些成功转向商品价值模式的企业。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月6日 01:25",
+          "score": 7.0,
+          "tags": [
+            "supermarket",
+            "retail",
+            "business model",
+            "industry analysis",
+            "commercial real estate"
+          ],
+          "background": "中国超市行业经历了多年的洗牌，许多传统门店因租金上涨、电商竞争和消费习惯变化而关闭。传统模式依赖向供应商收取货架费以及从店内专柜收取租金，而非通过商品本身赚取差价。会员店收取年费并提供精选的大包装商品，硬折扣店则聚焦有限SKU和供应链效率以提供低价。转向商品价值模式意味着零售商必须投资于采购、自有品牌和生鲜能力，以实现差异化和生存。",
+          "references": [
+            {
+              "title": "2025年“Sam’s CLUB山姆会员店”商业模式深度解析与竞争力研究",
+              "url": "https://zhuanlan.zhihu.com/p/1967181888453083269"
+            },
+            {
+              "title": "深度拆解仓储会员店模式，看Costco、山姆、Fudi等玩家的竞争底牌-36氪",
+              "url": "https://www.36kr.com/p/3012173206365448"
+            },
+            {
+              "title": "西泠雪：2023年度 折 扣 连锁品牌TOP20_联商专栏",
+              "url": "http://blog.linkshop.com/u/13321115906/530457.html"
+            }
+          ]
+        },
+        {
+          "rank": 27,
+          "headline": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+          "url": "https://www.tmtpost.com/8230262.html",
+          "tldr": "一篇分析文章从最新榜单变化切入，指出美国大模型再度领先，而国产大模型此前依靠工程优化和知识蒸馏追赶的路径正面临蒸馏通道收窄等挑战。",
+          "summary": "一篇分析文章从最新榜单变化切入，指出美国大模型再度领先，而国产大模型此前依靠工程优化和知识蒸馏追赶的路径正面临蒸馏通道收窄等挑战。文章重点解读了RSI递归自改进带来的新竞争逻辑，并提出中国需搭建自主闭环研发体系的判断。 这很重要，因为它标志着中美AI竞争可能从模型层面的追赶转向自我改进AI系统的竞赛，如果中国无法建立自主创新闭环，差距可能进一步拉大。这将影响中国AI企业、政策制定者以及依赖先进模型和算力的更广泛科技生态。 文章指出，知识蒸馏依赖教师模型产生的软标签来训练较小的学生模型，但获取顶级教师模型的渠道正受到限制。文章还介绍了RSI是AI系统迭代设计更强大继任者的过程，并提到算力受限正推动中国企业转向软硬件协同优化。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月6日 01:25",
+          "score": 7.0,
+          "tags": [
+            "大模型",
+            "中美AI竞争",
+            "模型蒸馏",
+            "RSI递归自改进",
+            "算力受限"
+          ],
+          "background": "知识蒸馏是一种技术，利用大型“教师”模型的输出（软标签）来训练较小的“学生”模型，从而高效迁移能力。递归自改进（RSI）是一种假设过程，AI系统迭代设计更强大的继任者，可能带来能力的快速提升。在中美AI竞争背景下，先进芯片出口管制限制了中国企业获取算力，促使它们依赖工程优化和对开源或泄露模型的蒸馏。",
+          "references": [
+            {
+              "title": "知識蒸餾 - 维基百科，自由的百科全书",
+              "url": "https://zh.wikipedia.org/wiki/%E7%9F%A5%E8%AD%98%E8%92%B8%E9%A4%BE"
+            },
+            {
+              "title": "Recursive self - improvement - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+            },
+            {
+              "title": "DeepSeek跑上昇腾，国产 算 力 替代还要闯几关",
+              "url": "https://www.cls.cn/detail/2552377"
+            }
+          ]
+        },
+        {
+          "rank": 28,
+          "headline": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+          "url": "https://www.tmtpost.com/8230048.html",
+          "tldr": "本文梳理了中美十几年的拉新补贴实践，从Google Pay到2026年春节AI红包，并引入对照组方法来计算每个真新增用户的增量成本。",
+          "summary": "本文梳理了中美十几年的拉新补贴实践，从Google Pay到2026年春节AI红包，并引入对照组方法来计算每个真新增用户的增量成本。文章区分了“动作”和“行为”，以揭示有多少补贴花在了本来就会来的用户身上。 这篇分析对大型科技公司的增长和营销团队很有价值，因为它指出了拉新策略中常见的低效问题，并提供了可操作的见解来优化补贴支出。它有助于企业避免将资源浪费在并非真正增量的用户身上。 文章解释了如何利用对照组将补贴带来的增量效果与自然转化用户区分开，从而计算每个真新增用户的真实成本。它强调许多由补贴驱动的“新用户”并非真正增量，导致大量支出被浪费。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月5日 10:44",
+          "score": 7.0,
+          "tags": [
+            "用户增长",
+            "补贴策略",
+            "拉新",
+            "增量分析",
+            "大厂动态"
+          ],
+          "background": "拉新补贴（如现金奖励或红包）是科技公司常用的吸引新用户的手段。然而，如果没有恰当的衡量方法，很难知道有多少用户本来就会加入。使用对照组的增量分析有助于分离出补贴的真实效果，这是增长黑客和营销实验中的关键概念。",
+          "references": [
+            {
+              "title": "yunyingpai.com/work/590323.html",
+              "url": "https://www.yunyingpai.com/work/590323.html"
+            },
+            {
+              "title": "用 户 增 长 的工作逻辑：从宏观到微观发现 增 长 - 增 长 黑客",
+              "url": "https://www.growthhk.cn/cgo/user/55804.html"
+            },
+            {
+              "title": "用 户 增 长 方 法 论 | 五个步骤，构建95 分 APP 增 长 方 案_爱运营",
+              "url": "https://www.iyunying.org/growth-hacker/272230.html"
+            }
+          ]
+        },
+        {
+          "rank": 29,
+          "headline": "具身智能数据赛道吸金460亿元，商业化难题待解",
+          "url": "https://www.tmtpost.com/8229966.html",
+          "tldr": "据钛媒体报道，尽管人形机器人整机尚未实现商业化，但已有460亿元融资涌入具身智能数据赛道。",
+          "summary": "据钛媒体报道，尽管人形机器人整机尚未实现商业化，但已有460亿元融资涌入具身智能数据赛道。这波投资热潮凸显了数据作为机器人商业化关键瓶颈的地位，同时也引发了关于跨本体数据复用、标准化以及可持续商业模式的未解难题。 这波资本涌入表明，投资者将数据基础设施（而不仅仅是硬件）视为扩展具身智能的基础，这可能加速整个机器人生态系统的进步。然而，由于缺乏经过验证的商业化路径，如果数据收集和复用挑战仍未解决，该行业可能面临资金泡沫风险。 文章强调了三个持续存在的挑战：跨本体数据复用（在不同机器人本体之间迁移数据）、标准化（如人形机器人数据集的ISO工作）以及将收集的数据转化为改进机器人策略的闭环能力。这些技术障碍直接影响以数据为核心的企业的商业可持续性。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月5日 10:39",
+          "score": 7.0,
+          "tags": [
+            "embodied AI",
+            "humanoid robots",
+            "data infrastructure",
+            "funding",
+            "commercialization"
+          ],
+          "background": "具身智能是指通过传感器和执行器与物理世界交互的人工智能系统，例如人形机器人。训练这些系统需要从真实世界交互中收集的大规模高质量数据，但由于机械结构、传感器和动作接口的差异，在一种机器人上收集的数据通常难以直接用于另一种机器人。ISO 26264-1等标准旨在规范人形机器人数据集，以实现物理经验在不同机器人和组织之间的积累。",
+          "references": [
+            {
+              "title": "ReEmbody: Cross-Embodiment Data Reuse for Real-World Robot ...",
+              "url": "https://dagroup-pku.github.io/ReEmbody.github.io/"
+            },
+            {
+              "title": "Data Standards for Humanoid Robotics: The Missing ...",
+              "url": "https://arxiv.org/pdf/2606.19769v1"
+            },
+            {
+              "title": "ISO/CD 26264-1 - Humanoid robot datasets — Part 1: General ...",
+              "url": "https://www.iso.org/standard/93011.html"
+            }
+          ]
+        },
+        {
+          "rank": 30,
+          "headline": "国家电网250亿元特高压设备招标超去年全年",
+          "url": "https://www.tmtpost.com/8230083.html",
+          "tldr": "国家电网近日发布2026年特高压项目第六次设备招标公告，涉及24个标段、166个包，市场机构测算本批次规模有望超过250亿元。",
+          "summary": "国家电网近日发布2026年特高压项目第六次设备招标公告，涉及24个标段、166个包，市场机构测算本批次规模有望超过250亿元。这一单批次金额已超过2025年全年特高压设备招标规模。 此次招标凸显电网投资明显加码，为变压器、开关设备、线缆及控制保护系统等电力设备产业链带来重大订单机会。中标供应商有望获得可观的收入保障，而投资规模也印证了特高压作为中国能源转型主动脉的地位。 本次招标共24个标段、166个包，250亿元为市场机构测算而非官方公布总额。在特高压项目投资中，设备投资通常约占35%，其余为基建及其他投资以及铁塔与线缆投资。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月5日 10:38",
+          "score": 7.0,
+          "tags": [
+            "特高压",
+            "电网投资",
+            "电力设备",
+            "招标",
+            "能源基建"
+          ],
+          "background": "在中国，特高压指交流1000千伏、直流±800千伏及以上的电压等级，是世界上最先进的输电技术之一，适用于大容量、远距离输电。中国首个特高压交流试验示范工程（晋东南—南阳—荆门）于2006年奠基、2009年投运，全面验证了自主研发的特高压技术。核心设备包括换流变压器、主变压器、并联电抗器、GIS开关设备及直流控制保护系统，招标通常通过特高压工程电子招采平台等渠道进行。",
+          "references": [
+            {
+              "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？-钛...",
+              "url": "https://www.tmtpost.com/8230083.html"
+            },
+            {
+              "title": "特高压 - 百度百科",
+              "url": "https://baike.baidu.com/item/%E7%89%B9%E9%AB%98%E5%8E%8B/10879188"
+            },
+            {
+              "title": "中国特高压引领能源变革：发展、升级与未来技术图景",
+              "url": "https://zhuanlan.zhihu.com/p/1918266277237073211"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "customer-service",
+      "title": "🎧 客服行业动态",
+      "items": [
+        {
+          "rank": 31,
+          "headline": "加州将要求大型企业提供“人工客服权”",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCcnNIWnlBaThjM0NpeklHSlo5azA0NHZoN1UzVC0zRFpPVWh4MGgyNmZ1V212UHFNT2cxQmw4RDJta0VTUFZzeFBfS2g1RW9HaVhSRERVUjU0T2QzVm4yWA?oc=5",
+          "tldr": "加州AB 1609法案将要求大型企业为消费者提供联系人工客服代表的途径，该法律将于2027年生效。",
+          "summary": "加州AB 1609法案将要求大型企业为消费者提供联系人工客服代表的途径，该法律将于2027年生效。企业必须在15分钟内提供真人客服，或允许客户预约通话。 这是一个重要的监管先例，可能重塑各行业的客户服务运营和自动化策略，迫使企业重新考虑对聊天机器人和IVR系统的依赖。它可能影响其他州通过类似法律，直接影响人员配置和技术投资。 该法律适用于大型私营企业，要求它们在其网站上清晰醒目地公布电话客服号码。执法由公共检察官负责，15分钟规则是关键合规基准。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 19:30",
+          "score": 8.0,
+          "tags": [
+            "customer service",
+            "regulation",
+            "California",
+            "human rights",
+            "automation"
+          ],
+          "background": "加州AB 1609法案被称为“人工客服权”法律，旨在解决消费者对自动化客服系统日益增长的不满。随着企业越来越多地部署AI聊天机器人和交互式语音应答（IVR）系统以降低成本，许多消费者发现很难联系到人工客服。该法律旨在平衡自动化效率与消费者获得人工交互的权利。",
+          "references": [
+            {
+              "title": "Right to Human Customer Service: California AB 1609",
+              "url": "https://noverica.com/right-to-human-customer-service-california-ab-1609/"
+            },
+            {
+              "title": "California to chatbot-weary customers: Starting in 2027, you ...",
+              "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+            },
+            {
+              "title": "California AB1609: Customer service… | Takes Effect Jan 2027",
+              "url": "https://www.ailawsbystate.com/law/CA/ab1609-customer-service-chatbots"
+            }
+          ]
+        },
+        {
+          "rank": 32,
+          "headline": "加州AB 1609规定AI客服须在15分钟内转接真人",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJV3Y0NFNaMXVGTFVpcU1jYUFBbkpuVVFSeFY0aHhkZ25uM0dBQmczTFJiVnl0bEo5UEZEZjBEQjYyeE9FUVpnOFBsdlRhYUdERWpidzBMVDQ4anc3cFJ1WnVHaw?oc=5",
+          "tldr": "加州AB 1609法案要求使用AI客服聊天机器人的企业，在用户请求后15分钟内必须转接真人客服。",
+          "summary": "加州AB 1609法案要求使用AI客服聊天机器人的企业，在用户请求后15分钟内必须转接真人客服。该法律为AI与人工客服的交接设定了明确的监管标准，并将于2027年1月生效。 这是首批针对AI客服的具体法规之一，直接影响企业部署聊天机器人和设计转接流程的方式。它可能为其他州树立先例，并影响全美的客服运营。 该法律适用于全国年总营收超过5亿美元的企业，并专门针对客服聊天机器人。它建立在加州现有法律基础上，该法律禁止机器人误导用户对其人工身份的认知。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 23:01",
+          "score": 8.0,
+          "tags": [
+            "AI customer service",
+            "regulation",
+            "California",
+            "AB 1609",
+            "human handoff"
+          ],
+          "background": "AI客服聊天机器人越来越多地用于处理常规咨询，但在复杂问题上往往力不从心，导致用户无法联系到真人时感到沮丧。人工转接——即将对话从AI转移到人工客服的过程——是平衡自动化与客户满意度的关键设计考量。加州AB 1609是监管AI以确保透明度和问责制的更广泛趋势的一部分。",
+          "references": [
+            {
+              "title": "Bill Text: CA AB1609 | 2025-2026 | Regular Session - LegiScan",
+              "url": "https://legiscan.com/CA/text/AB1609/id/3325172"
+            },
+            {
+              "title": "California AB1609: Customer service… | Takes Effect Jan 2027",
+              "url": "https://www.ailawsbystate.com/law/CA/ab1609-customer-service-chatbots"
+            }
+          ]
+        },
+        {
+          "rank": 33,
+          "headline": "加州通过法律保障消费者转接人工客服的权利",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkSnFxblZ1bDRtc3R4QzhPRDR1TzEyUUFJS0RDUHEtdzk3N3RFT3pPXzdSWG95MTNIdGl5RmpvcUlSZjlOYkVFc2poc0QzV3hGdzF4WFhCZ3J1RlNTR2NRS3dxb0gxU3cwN0UzYzJ0YTZsZkQzUzRWT21PTEQ?oc=5",
+          "tldr": "加州通过了一项法律，保障消费者转接人工客服的权利，要求企业披露这一选项，并确保等待时间不超过15分钟。",
+          "summary": "加州通过了一项法律，保障消费者转接人工客服的权利，要求企业披露这一选项，并确保等待时间不超过15分钟。 这是客户服务行业的一项重大监管变革，可能迫使企业重新设计支持渠道，并为其他地区树立先例。 该法律既要求披露信息，又规定联系人工客服的最长等待时间为15分钟，这可能导致企业运营成本增加。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 16:41",
+          "score": 8.0,
+          "tags": [
+            "customer service",
+            "regulation",
+            "California",
+            "consumer rights",
+            "human agent"
+          ],
+          "background": "随着企业越来越多地采用AI聊天机器人和自动化系统提供客户服务，消费者难以联系到人工客服。加州的法律旨在通过确保消费者在需要时能够获得人工支持来保护消费者权益。",
+          "discussion": "Hacker News的评论者指出，该法律要求披露信息并规定等待时间少于15分钟，一些人担心企业可能会将完整客服中心的成本转嫁给加州消费者，而背后其实有完全能胜任的LLM在等待。其他人指出，人工客服成本高昂，要求在升级前进行多次交互有助于识别有流失风险的客户。",
+          "references": [
+            {
+              "title": "California to require businesses to provide customers with human ...",
+              "url": "https://news.ycombinator.com/item?id=50771319"
+            }
+          ]
+        },
+        {
+          "rank": 34,
+          "headline": "停车付费误点成99.8元包月，引发对“手机牛皮癣”陷阱的担忧",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzeDlfdV9NeEdQSmhnU3hCeTU4ZHpiWHRmVHBjcnZZbUV6MW5XUmRFdjN5TnBFNUxER3V3REFSNkxybmJiZmRGY1RYQ3hNWW0wRUllelRBSktnOTg?oc=5",
+          "tldr": "一名用户因误点停车付费选项，意外订阅了每月99.8元的包月服务，这凸显了误导性用户界面导致意外订阅的问题，此类问题常被称为“手机牛皮癣”。",
+          "summary": "一名用户因误点停车付费选项，意外订阅了每月99.8元的包月服务，这凸显了误导性用户界面导致意外订阅的问题，此类问题常被称为“手机牛皮癣”。 这一事件突显了移动应用中欺骗性设计模式的普遍性，这些模式可能使消费者陷入定期付款的陷阱，影响用户信任，并需要更好的监管和消费者保护措施。 订阅陷阱通常涉及预勾选框、不明确的条款和隐藏的自动续费条款，使用户难以注意到或取消订阅。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 11:47",
+          "score": 6.0,
+          "tags": [
+            "customer service",
+            "user experience",
+            "subscription traps",
+            "mobile payments",
+            "consumer complaints"
+          ],
+          "background": "订阅陷阱是一种欺骗性行为，用户在未明确同意的情况下被注册为定期付款，通常通过误导性界面或隐藏条款实现。在中国，此类陷阱被俗称为“手机牛皮癣”，因为它们难以根除。消费者可以通过仔细阅读条款、避免预勾选框和定期检查应用订阅来保护自己。",
+          "references": [
+            {
+              "title": "Subscription traps: Risks, consequences, and best practices ...",
+              "url": "https://promon.io/mobile-attack-vector-library/subscription-traps"
+            },
+            {
+              "title": "Subscription traps - bacs.admin.ch",
+              "url": "https://www.bacs.admin.ch/en/subscription-traps"
+            }
+          ]
+        },
+        {
+          "rank": 35,
+          "headline": "小米承诺8年免费流量却故障一个月，客服让用户去车库“罚站”",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42S2hEZXdkMlNfVlIwUXNxaTl6WUxMM0lVZE1heXhKVlB1ejNKdGV4QW5EckVHcVVBSGZ4U2FzTWF3cTNFTmZneXVWU1JOS2RJNjd6dVUtMVlxSGxlZE51NXJJZw?oc=5",
+          "tldr": "一位小米用户反映，其家用充电桩的数据服务故障长达一个月，联系客服后却被建议去车库“罚站”使用服务，而小米曾承诺充电桩提供8年免费流量。",
+          "summary": "一位小米用户反映，其家用充电桩的数据服务故障长达一个月，联系客服后却被建议去车库“罚站”使用服务，而小米曾承诺充电桩提供8年免费流量。 这一事件凸显了小米的营销承诺与实际售后服务之间的差距，随着小米扩展其电动汽车和智能家居生态，这可能损害用户信任。 “8年”指的是充电桩的设计使用寿命，而非用户的终身，这一点在细则中有所说明；故障导致用户一个月内无法使用远程功能。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 03:06",
+          "score": 6.0,
+          "tags": [
+            "customer service",
+            "after-sales",
+            "Xiaomi",
+            "complaint",
+            "service failure"
+          ],
+          "background": "小米为SU7电动汽车推出的家用充电桩宣传“终身免费4G联网”，但小字注明“终身”指产品8年的设计寿命。这种营销方式被批评为误导，因为其他车企通常提供覆盖车辆整个使用寿命的终身服务。",
+          "references": [
+            {
+              "title": "小米家用充电桩，终身免费4G联网？ 乍一真感动，雷总又给用户发大福利...",
+              "url": "https://www.toutiao.com/w/1844238686417161/"
+            },
+            {
+              "title": "如何看待小米充电桩终身包流量广告宣传下面小字（终身免费指设计使用...",
+              "url": "https://www.zhihu.com/question/1955991133336375341"
+            }
+          ]
+        },
+        {
+          "rank": 36,
+          "headline": "IBM强调AI在保险客户体验中的作用",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CMTNLaXZmUkk0UkR6Y190NnVKYjBYUUs3c3ZBYTZlQnBrcEpjYXNmTDdWTm5ZZDZEczQzbXpqRGRaVWJ1ZWdqbUhET2FuV0txeVIxTWNSYlVWN3J0bC02eFdUUkJ5NmhpeTVuVWdnbG5GdmNIOWhJS0hsamlzR3c?oc=5",
+          "tldr": "IBM发布了一篇新的洞察文章，讨论根据IBM商业价值研究院（IBV）的报告，在整个保险客户旅程中融入AI可以显著提高客户满意度和留存率。",
+          "summary": "IBM发布了一篇新的洞察文章，讨论根据IBM商业价值研究院（IBV）的报告，在整个保险客户旅程中融入AI可以显著提高客户满意度和留存率。文章强调从深厚的行业专业知识和基于AI的工具入手，以实现速度、准确性和效率的提升。 这很重要，因为保险公司面临现代化运营和满足不断上升的消费者期望的压力，而AI驱动的客户体验正成为关键的竞争差异化因素。客户服务专业人员和保险业领导者可以利用这些见解来优先考虑AI投资，以提高留存率和信任度。 文章引用了IBV的报告，但摘要中没有提供具体指标或案例研究；它侧重于AI与行业专业知识相结合时改变保险客户旅程的潜力。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 15:17",
+          "score": 5.0,
+          "tags": [
+            "insurance",
+            "customer experience",
+            "IBM",
+            "customer service",
+            "industry trends"
+          ],
+          "background": "保险行业的客户体验涵盖保单持有人与保险公司之间的所有互动，从购买保单到提出索赔。保险公司越来越多地采用AI技术，如聊天机器人、个性化推荐和自动化理赔处理，以改善服务和效率。IBM是保险行业AI和云解决方案的主要供应商，其IBV发布关于商业趋势的研究。",
+          "references": [
+            {
+              "title": "Customer Experience for the Insurance Industry | IBM",
+              "url": "https://www.ibm.com/think/insights/customer-experience-for-insurance"
+            },
+            {
+              "title": "Insurance Industry Solutions | IBM",
+              "url": "https://www.ibm.com/industries/insurance"
+            }
+          ]
+        },
+        {
+          "rank": 37,
+          "headline": "IBM强调数据科学助力客户体验",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2VidmVyT1lwTzlHQXdscnUyX1hDbFVGV1J0UEMwa0VXUC1ndm1hVHFYb2FHNTkxMmF3Q1ljMUVsZDUwdFJNdXhzWi1kVU42bVd6WVh1RmZfd0h3ODRZTGNDRnBnUFRmZVBPbExOaU9Vc1Rnby1KbG9MZkRqWEdwRDUtUQ?oc=5",
+          "tldr": "IBM发布文章讨论数据科学如何提升客户体验，很可能在推广其自身的分析和AI解决方案。",
+          "summary": "IBM发布文章讨论数据科学如何提升客户体验，很可能在推广其自身的分析和AI解决方案。文章强调个性化和数据驱动的洞察以改善客户互动。 这很重要，因为客户体验是关键竞争差异化因素，数据科学使公司能够个性化互动并减少流失。IBM的关注反映了在客户服务中使用AI和分析的增长趋势。 文章可能提及IBM的SPSS预测分析和客户体验套件等工具，这些工具有助于捕获客户输入并优化营销工作。然而，它可能缺乏技术深度和具体案例研究。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 15:17",
+          "score": 4.0,
+          "tags": [
+            "data science",
+            "customer experience",
+            "IBM",
+            "customer service",
+            "analytics"
+          ],
+          "background": "数据科学涉及使用统计、机器学习和分析从数据中提取洞察。在客户体验中，它用于个性化服务、预测流失和优化营销。IBM提供各种分析和AI解决方案，帮助企业利用数据获得更好的客户成果。",
+          "references": [
+            {
+              "title": "Data Science for Customer Experience | IBM",
+              "url": "https://www.ibm.com/think/insights/data-science-for-customer-experience"
+            },
+            {
+              "title": "Customer Experience Consulting | IBM",
+              "url": "https://www.ibm.com/consulting/customer-experience"
+            }
+          ]
+        },
+        {
+          "rank": 38,
+          "headline": "中国纯血AI闭环：国芯训国模，国产算力喂出超强大脑",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51OXhjN3FOcEt5UkdGelpVbFRhZTQ4WG1iaWcwRWJDTEpBNkdNWGdjZVR1cWN5MUMzNE8yaW12VHJhc2VPUThleQ?oc=5",
+          "tldr": "智源社区的一篇标题报道称，中国纯血AI已实现闭环，即用国产芯片训练国产大模型，被视为国产算力的里程碑。",
+          "summary": "智源社区的一篇标题报道称，中国纯血AI已实现闭环，即用国产芯片训练国产大模型，被视为国产算力的里程碑。文章强调“国芯训国模”成为热门趋势，表明国产算力已能“喂”出超强大脑。 这标志着可能减少对英伟达GPU和国外AI技术栈的依赖，从而降低中国AI开发者的供应链风险和成本。它可能加速华为昇腾、寒武纪等国产AI芯片在云服务商和企业中的采用，影响更广泛的AI基础设施市场。 闭环不仅涉及芯片，还包括训练框架和模型研发，例如韶关的万卡昇腾集群和美团基于5万余张国产芯片训练的LongCat-2.0。然而，硬件集群跑通不等于生态成熟，工具链和适配方面仍存在挑战。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月5日 06:30",
+          "score": 4.0,
+          "tags": [
+            "domestic AI chips",
+            "AI infrastructure",
+            "China tech",
+            "customer service industry",
+            "industry news"
+          ],
+          "background": "中国一直在大力投资华为昇腾、寒武纪等国产AI芯片，以减少对美国出口管制下的英伟达的依赖。“国芯训国模”指的是用这些国产芯片训练DeepSeek、ChatGLM等大语言模型，打造自给自足的AI供应链。近期里程碑包括大规模集群和模型适配，但生态仍在发展中。",
+          "references": [
+            {
+              "title": "总投资60亿元！ 大湾区首个“ 国 芯 训 国 模 ”万卡智 算 集群在韶关上线 - 21...",
+              "url": "https://m.21jingji.com/article/20260709/herald/0600deba79835dd3320d67bb5e0f5f02.html"
+            },
+            {
+              "title": "国产芯片万卡集群训练万亿大模型，英伟达不可替代性正松动",
+              "url": "https://www.iimedia.cn/c1099/113122.html"
+            },
+            {
+              "title": "央企采用华为近8200颗芯片，训练出一个2850亿参数的纯国产大模型|算法...",
+              "url": "https://www.163.com/dy/article/LD603U3F0531SG98.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
