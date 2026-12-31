@@ -1,0 +1,1310 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "title": "Horizon 每日速递",
+    "generated_at": "2026-12-31T02:22:19Z",
+    "total_fetched": 156,
+    "total_selected": 40
+  },
+  "sections": [
+    {
+      "key": "energy",
+      "title": "🔋 能源政策资讯",
+      "items": [
+        {
+          "rank": 1,
+          "headline": "国家能源局解读抽水蓄能高质量发展指导意见",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vb0REV0hWV25Sb3o2cWVKbGxEbkpROWNZWm5OTnpUcnNNZmhkc0RfVWVBeHdyN2hfTVowY3F0QjNscDdtMGg3WkNDc1EyNDdxMkE?oc=5",
+          "tldr": "国家能源局就新发布的《关于进一步推动抽水蓄能高质量发展的指导意见》答记者问，阐释了政策背景、目标与实施要点。",
+          "summary": "国家能源局就新发布的《关于进一步推动抽水蓄能高质量发展的指导意见》答记者问，阐释了政策背景、目标与实施要点。该指导意见提出到2030年全国抽水蓄能装机规模达到1.6亿千瓦左右。 该政策直接影响抽水蓄能项目的规划、电价机制与投资预期，而抽水蓄能是消纳快速增长可再生能源的关键灵活性资源。它为能源政策制定者、电力行业从业者及储能领域投资者提供了重要参考。 该答记者问属于政策解读而非新政策发布，以问答形式阐明实施要点，并未引入额外约束性规则。到2030年约1.6亿千瓦的装机目标为省级规划和项目核准提供了具体的容量基准。",
+          "source_type": "google_news",
+          "source_name": "https://www.gdshe.org/",
+          "published": "12月30日 09:38",
+          "score": 8.0,
+          "tags": [
+            "抽水蓄能",
+            "能源政策",
+            "新型储能",
+            "电力系统",
+            "国家能源局"
+          ],
+          "background": "抽水蓄能电站通过在电力富余时抽水上山、在用电高峰时放水发电，承担调峰、填谷、调频和事故备用等任务。2021年国家发展改革委印发的633号文件确立了抽水蓄能“容量电价+电量电价”的两部制电价机制。国家能源局此次指导意见在此基础上进一步推动装机规模扩大，以支撑可再生能源消纳。",
+          "references": [
+            {
+              "title": "【关于进一步完善 抽 水 蓄 能 价 格形成 机 制 的意见(发改 价 格〔2021〕 633...",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202105/t20210507_1279341.html"
+            },
+            {
+              "title": "两 部 门发文完善发 电 侧 容 量 电 价 机 制 南网储 能 回应影响_腾讯新闻",
+              "url": "https://news.qq.com/rain/a/20260201A05BKD00"
+            },
+            {
+              "title": "湖北“十四五”将建200万千瓦 新 型 储 能 -湖北省发展和改革委员会",
+              "url": "https://fgw.hubei.gov.cn/gzjj/dtyw/fgyw/202211/t20221128_4428297.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "headline": "PJM预警2027年停电风险，AI电力需求激增",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVb2htbkh5bzd3NnZrNHdEV3ZRQmNvWm1QT1l5U0s2UHowQXVBOS03WHdhWGE4WDZGQVd5cERNcWw0dWU2WXlDSnZRbWY4RVVvMHQtSmdyNGJzYTh1c1J5dQ?oc=5",
+          "tldr": "美国最大电网运营商PJM Interconnection警告称，特朗普政府推动的AI扩张将撞上电力供应瓶颈，2027年存在停电风险，而到2029-30规划年度电力容量缺口可能翻倍至1.6万兆瓦。",
+          "summary": "美国最大电网运营商PJM Interconnection警告称，特朗普政府推动的AI扩张将撞上电力供应瓶颈，2027年存在停电风险，而到2029-30规划年度电力容量缺口可能翻倍至1.6万兆瓦。 这一预警凸显了AI数据中心快速建设与电网可靠性之间日益加剧的矛盾，将影响美国中大西洋和中西部地区的数百万用户，并迫使政策制定者在能源安全与AI竞争力之间寻求平衡。 该预警为二手转述，缺乏PJM原始数据与深度分析，且未提供社区讨论；PJM从芝加哥到新泽西服务约6700万用户，近期容量拍卖价格已创历史新高。",
+          "source_type": "google_news",
+          "source_name": "证券之星",
+          "published": "12月30日 08:31",
+          "score": 7.0,
+          "tags": [
+            "能源政策",
+            "电网可靠性",
+            "AI数据中心",
+            "电力需求",
+            "PJM"
+          ],
+          "background": "PJM Interconnection是美国区域输电组织，也是美国最大的电网运营商，负责协调13个州及哥伦比亚特区的电力供应。AI数据中心在训练和推理过程中需要大量且持续的电力，正将电网推向极限，促使运营商重新评估备用容量与可靠性。容量拍卖决定为满足未来需求而锁定的发电量，价格飙升反映出供应日益紧张。",
+          "references": [
+            {
+              "title": "PJM Interconnection - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/PJM_Interconnection"
+            },
+            {
+              "title": "Mid-Atlantic States, PJM Agree to Price Cap for Capacity Auction ...",
+              "url": "https://insideclimatenews.org/news/30012025/mid-atlantic-states-pjm-electricity-price-cap/"
+            },
+            {
+              "title": "Data center sustainability | Deloitte insights",
+              "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2025/genai-power-consumption-creates-need-for-more-sustainable-data-centers.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "headline": "美国紧急石油储备降至1982年以来最低水平",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPR0E5MzhUSVR3Tk9tdHJrOUpIZkx6WWgtWGp1akdZUnlVRGxfZFFhZktQQmJqcGs5UHE4SzVHZ1BRZzBCT3NfZGlLTFo2VlRyZlA1YTM3S1dnLVJvZmNzV3V2OVJnNlczZkx4SHE4VTRGLUk4cTh3X3pISDYwcGM3bnhPUElKdUZObkVlRWdoQXJ2dmpqYWVkcEQ3cmo5TnJUbTRScGRpcTBDbVlqQTYwZkNubk9BREkxdjZ1UFRKSThyNHNhYlNrVkRuVzlleklXOGFWQnFXdmViXzkzYjdLLXl4ZWxKUzBIWGc2SEFNVzZRdk04NUFXX3EwUFdmSmdiclNUS01XRV9oSDZLemVQSnpJQk0yZGVHVGw2NFkzWU01TmVvcXZvSUxVeWI0eXdQa1U0Rg?oc=5",
+          "tldr": "据一则简讯报道，美国战略石油储备已降至1982年以来的最低水平。",
+          "summary": "据一则简讯报道，美国战略石油储备已降至1982年以来的最低水平。这一下降反映了多年来的释放和有限的回补，使储备处于历史低位缓冲。 战略石油储备的枯竭削弱了政府在供应中断时缓冲石油市场冲击和稳定汽油价格的能力。这也引发了关于如何以及何时回补储备而不给纳税人和市场带来压力的政策问题。 战略石油储备储存在墨西哥湾沿岸的盐穴中，其释放和回补速度受到物理基础设施和维护需求的限制。该报道未提供具体的桶数或回补时间表，因此确切水平和政策回应尚不明确。",
+          "source_type": "google_news",
+          "source_name": "和平日报",
+          "published": "12月30日 05:35",
+          "score": 7.0,
+          "tags": [
+            "Strategic Petroleum Reserve",
+            "US energy policy",
+            "energy security",
+            "oil markets",
+            "supply buffer"
+          ],
+          "background": "战略石油储备成立于1975年，即1973年石油禁运之后，旨在保护美国免受供应紧急情况的影响。它是世界上最大的紧急原油储备，储存在墨西哥湾沿岸四个联邦拥有的地点。拜登政府从2021年开始在高油价期间释放了超过1.8亿桶石油，共和党人则推动以130亿美元回补储备。",
+          "references": [
+            {
+              "title": "How SPR’s Salt Caverns Work —And What Limits Drawdown , Refill",
+              "url": "https://www.hartenergy.com/policy-and-regulation/he-siddarth-misra-strategic-petroleum-reserve-spr/"
+            },
+            {
+              "title": "Politics Drained the Strategic Petroleum Reserve , Reforms Can Refill ...",
+              "url": "https://www.ntu.org/foundation/detail/politics-drained-the-strategic-petroleum-reserve-reforms-can-refill-it-without-soaking-taxpayers"
+            },
+            {
+              "title": "Republicans Push to Refill the Strategic Petroleum Reserve With...",
+              "url": "https://oilprice.com/Energy/Energy-General/Republicans-Push-to-Refill-the-Strategic-Petroleum-Reserve-With-13-Billion.html"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "headline": "山东公示12家虚拟电厂注册入市",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42TVA2ZEFmeDQ3amZCeFN3UUNqcTRKalNEYWI4MTNYdnc5bXdmNDhkaGotZVY1bTE2aUxHMjh1STRidUVEdHlQU2Q5NXRlRHZ1WFBIcQ?oc=5",
+          "tldr": "据世纪新能源网报道，山东省公示了12家获批注册并参与电力市场的虚拟电厂名单。",
+          "summary": "据世纪新能源网报道，山东省公示了12家获批注册并参与电力市场的虚拟电厂名单。 这是中国需求侧灵活性资源发展的一个具体监管里程碑，表明虚拟电厂正从试点项目走向商业化市场参与，并扩大了可参与省级电力市场竞价的聚合商范围。 该公示属于常规省级行政审批公告，并无新颖的政策设计；这12家虚拟电厂将按照中国虚拟电厂、聚合单元和底层资源的三级注册结构，通过注册的聚合单元参与交易。",
+          "source_type": "google_news",
+          "source_name": "世纪新能源网",
+          "published": "12月30日 09:19",
+          "score": 6.0,
+          "tags": [
+            "虚拟电厂",
+            "电力市场",
+            "山东",
+            "需求侧响应",
+            "能源政策"
+          ],
+          "background": "虚拟电厂是一种聚合分布式能源资源（如光伏、储能和柔性负荷）的系统，使其能够像一座电厂一样运行，从而帮助运营商平衡供需并参与能源市场。中国是全球最大的电力生产国，需求响应机制正越来越多地用于将大规模可再生能源接入电网。中国关于虚拟电厂交易的指导意见要求统一数据、通信和网络安全标准，并要求每家虚拟电厂通过注册的聚合单元进行交易。",
+          "references": [
+            {
+              "title": "Virtual power plant - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Virtual_power_plant"
+            },
+            {
+              "title": "China ’s virtual power plant trading guidance calls for common data...",
+              "url": "https://world.medianama.com/chinas-virtual-power-plant-trading-guidance-calls-for-common-data-communication-and-cybersecurity-standards/"
+            },
+            {
+              "title": "Electricity sector in China - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_China"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "headline": "北京力争2027年规上制造业企业绿色化全面达标",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUU5ZYlNZNExnTmxfa2VQZXE2Q1FFUmxLZnprcld2ZWg3c0RsQ0NlYTB4ZXJxeG9Vcl9rQUxfaEw4VU0yRUl4aDhVYlFIZHNjanBGZ0FiT0d4dG1WY2NQcU1VU0xMLVBwb1lnYU9Xa3NibkxRMEJLS2N1QTR2eTFwbzcwY2psQ0V1bElBTDgyZkNOQ1ZUYVhOWkdGMnJEZ3ZyNnNwQnR1d0NMQVVVUXc?oc=5",
+          "tldr": "据《北京日报》报道，北京提出到2027年力争规模以上制造业企业绿色化全面达标的目标。",
+          "summary": "据《北京日报》报道，北京提出到2027年力争规模以上制造业企业绿色化全面达标的目标。这一表态释放出北京市推动制造业绿色转型提速的明确信号。 这一目标是北京市层面推动工业脱碳和能效提升的具体政策信号，可能促使本地制造企业加快采用清洁生产工艺和能源管理系统。同时，这也使北京与国家工业和信息化部主导的绿色制造体系建设保持一致。 该目标适用于规模以上制造业企业，按中国统计口径，规模以上工业企业是指年主营业务收入2000万元及以上的工业企业。报道未披露具体实施机制、企业分阶段时间表或未达标处罚措施。",
+          "source_type": "google_news",
+          "source_name": "北京日报",
+          "published": "12月30日 06:12",
+          "score": 6.0,
+          "tags": [
+            "energy policy",
+            "green manufacturing",
+            "industrial decarbonization",
+            "Beijing",
+            "China"
+          ],
+          "background": "中国绿色制造体系以绿色工厂、绿色工业园区和绿色供应链为主要载体，工业和信息化部发布了《绿色工厂评价通则》（GB/T 36132-2025）等评价标准。截至2026年初，工信部表示已培育绿色工厂8336家，约占规模以上制造业总产值的22%。北京此次提出的2027年目标，是将这一国家框架落到市级层面的具体举措。",
+          "references": [
+            {
+              "title": "正确解读 工 业 生产增长速度 - 国家 统 计 局",
+              "url": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/gysczzsd/202502/t20250226_1958801.html"
+            },
+            {
+              "title": "《 绿 色 工 厂 评 价 通则》 国 家 标 准 发布-北极星输配电网",
+              "url": "https://news.bjx.com.cn/html/20260107/1478481.shtml"
+            },
+            {
+              "title": "工 信部：已培育 绿 色 工 厂8336家，占规上 制 造 业 总产值的22% - 21财经",
+              "url": "https://m.21jingji.com/article/20260318/herald/681d7a03f6109eeaf8525a4a4295c99b.html"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "headline": "韩国中部发电公司入选基于ESS与AI虚拟电厂的社区太阳能项目",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JbU14YzZxbXMxVkRPTnNObjhVVW1mNmUxWTRyR0ZLZW41RTk4alVlUzBqOFJYMHpwd2JnUm1JNlpPUVlmbktSbnRlWWNOTksyOEZn?oc=5",
+          "tldr": "韩国中部发电公司（KOMIPO）最终入选一个社区太阳能项目，该项目将储能系统（ESS）与基于人工智能的虚拟电厂（VPP）相结合。",
+          "summary": "韩国中部发电公司（KOMIPO）最终入选一个社区太阳能项目，该项目将储能系统（ESS）与基于人工智能的虚拟电厂（VPP）相结合。此次入选标志着韩国在通过公用事业主导的项目聚合分布式太阳能发电方面又迈出一步。 此次入选表明韩国分布式太阳能聚合的政策势头仍在延续，国有公用事业公司正越来越多地被期望将社区太阳能与储能及虚拟电厂软件相结合。这对能源政策观察者以及虚拟电厂和储能供应商都具有意义，因为公用事业的参与能够加快聚合分布式资源的商业化规模。 该项目由国有公用事业公司KOMIPO主导，结合了ESS与基于AI的虚拟电厂技术；KOMIPO已运营包括15兆瓦槐山太阳能光伏电站在内的可再生能源资产。现有报道未披露具体装机容量、合同金额和项目时间表。",
+          "source_type": "google_news",
+          "source_name": "매일경제",
+          "published": "12月31日 00:19",
+          "score": 6.0,
+          "tags": [
+            "energy policy",
+            "virtual power plant",
+            "ESS",
+            "community solar",
+            "South Korea"
+          ],
+          "background": "虚拟电厂通过软件将大量小型分布式能源（如屋顶或社区太阳能和电池）聚合起来并统一调度，使其能够像一座电厂一样运行。韩国一直在通过合作社和市政项目扩大社区太阳能，目标是到2030年建成2500个社区太阳能合作社，并为2026年预留了5500亿韩元资金。KOMIPO是韩国国有发电公司之一，公用事业主导的虚拟电厂项目被视为在保持电网稳定的同时整合分布式太阳能的一种途径。",
+          "references": [
+            {
+              "title": "Korea Midland Power - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Korea_Midland_Power"
+            },
+            {
+              "title": "South Korea targets 2,500 community solar ... - pv magazine Global",
+              "url": "https://www.pv-magazine.com/2026/03/25/south-korea-targets-2500-community-solar-cooperatives-by-2030/"
+            },
+            {
+              "title": "Energy Aggregators Explained 2026: Business Model, FERC 2222...",
+              "url": "https://howtostoreelectricity.com/energy-aggregator/"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "headline": "我国“十五五”首个核准抽水蓄能电站新丰项目开工建设",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hY0xRcWJBSmFlbmNwRFUzNE5JWkR4ajdISnJjYXVqZm9SaWEtWXI1V3hZZU1BOTBKeExMajhaUDBCLXQ5NTBjbGZmemlISlBEa3JoRnFwcDYtNkI1OWVZanJPWVA?oc=5",
+          "tldr": "我国新丰抽水蓄能电站已正式开工建设，这是“十五五”规划期间首个获得核准的抽水蓄能项目。",
+          "summary": "我国新丰抽水蓄能电站已正式开工建设，这是“十五五”规划期间首个获得核准的抽水蓄能项目。该项目的启动标志着“十五五”期间新型储能建设序幕的拉开。 作为“十五五”首个核准的抽水蓄能项目，新丰电站释放了政策层面加大储能建设以支撑新能源消纳和电网灵活性的信号。它也为未来五年国家和省级能源规划的落地实施树立了标杆。 该消息来自中国煤炭资源网，未披露装机容量、投资金额或建设工期等具体技术参数。抽水蓄能电站通常由上水库、下水库、输水系统和厂房等组成，在用电低谷时抽水蓄能、高峰时放水发电。",
+          "source_type": "google_news",
+          "source_name": "中国煤炭资源网",
+          "published": "12月31日 01:42",
+          "score": 6.0,
+          "tags": [
+            "抽水蓄能",
+            "十五五规划",
+            "能源政策",
+            "储能",
+            "电力系统"
+          ],
+          "background": "抽水蓄能是目前技术最成熟、应用最广泛的大规模储能方式，对平抑风电、光伏等间歇性电源的波动至关重要。“十五五”规划纲要明确了新型储能多元化发展目标，各地正推动省级规划与国家能源规划衔接。新丰抽水蓄能电站是“十五五”期间首个获批的抽水蓄能项目。",
+          "references": [
+            {
+              "title": "总投资326...",
+              "url": "https://news.qq.com/rain/a/20231011A0A9CM00"
+            },
+            {
+              "title": "刘亚芳：新型 储 能 将成破解 能 源 “不可 能 三角”的密钥 - CSPPLAZA...",
+              "url": "https://www.cspplaza.com/article-30014-1.html"
+            },
+            {
+              "title": "news.bjx.com.cn/html/20260313/1487529.shtml",
+              "url": "https://news.bjx.com.cn/html/20260313/1487529.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "headline": "云南跨境电力贸易规模稳居全国第一",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3o4Z3pIMDdra29NTnd5NFhId3FIYlZNZXBhZU1yV1o1c0hrdXdwM0YxdDgwQXVQZnVrbzFFazdYU2p3V0RvUDVvVmdnX2o2WnVUNFBZcUpKREdiRnR3ZVZPc2NraVhwT29VbTlyekZpUU1LOWptSVFqMzdhQ21xSDhGeFVWTUY2?oc=5",
+          "tldr": "据搜狐网报道，云南省跨境电力贸易规模继续保持全国首位，凸显其在中国与周边国家电力互联互通中的枢纽地位。",
+          "summary": "据搜狐网报道，云南省跨境电力贸易规模继续保持全国首位，凸显其在中国与周边国家电力互联互通中的枢纽地位。 云南的领先地位凸显了中国与缅甸、老挝、越南等东南亚邻国电力互联互通的持续深化，有助于区域清洁能源优化配置和电力可靠供应。这使云南成为澜湄区域能源合作及中国区域能源战略的关键节点。 该报道属于常规性进展通报，未披露具体贸易电量、政策变化或技术突破。相关进展包括2025年1月由中国南方电网与老挝国家电力公司合资组建的老挝国家输电网公司投入运营，以及2023年云南能投以BOT模式投资建设的老柬500千伏输变电项目通电。",
+          "source_type": "google_news",
+          "source_name": "搜狐网",
+          "published": "12月30日 11:27",
+          "score": 6.0,
+          "tags": [
+            "跨境电力贸易",
+            "云南",
+            "能源合作",
+            "电力互联互通",
+            "区域能源政策"
+          ],
+          "background": "跨境电力贸易是指通过互联电网跨国输送电力，使各国能够平衡供需并共享可再生能源资源。云南与缅甸、老挝、越南接壤，已成为中国开展此类贸易的主要门户，中国南方电网等国有电力企业投资建设跨境输电线路和合资项目。澜湄区域电力需求增长迅速，各国加强电网互联互通的意愿日益强烈。",
+          "references": [
+            {
+              "title": "世界典型 跨 国 跨 区 电 力 交 易 对未来澜湄区域 电 力 交 易 模式的启示",
+              "url": "https://www.gei-journal.com/cn/journalsDetailsCn/20230528/1662642910493020160.html"
+            },
+            {
+              "title": "163.com/dy/article/JJPSB17E0514R9P4.html",
+              "url": "https://www.163.com/dy/article/JJPSB17E0514R9P4.html"
+            },
+            {
+              "title": "中老 电 力 互 联 互 通 新能源项目相关研究-期刊网",
+              "url": "https://www.qikanwang.com/thesis/view/8994754"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "headline": "宁波“风光火核储蓄”打捆送出变电站开工",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HVVg5NnA4d0stWlVwcEJtWXNTeFRoY0J5bllQaTJJaW9UNWk5WGdXN0VPZmxmMVFpdWwxcmVNejkyZFJxVHQycW04OEc?oc=5",
+          "tldr": "浙江宁波一座用于将风电、光伏、火电、核电及储能电力打捆送出的变电站项目正式开工。",
+          "summary": "浙江宁波一座用于将风电、光伏、火电、核电及储能电力打捆送出的变电站项目正式开工。该项目标志着多能互补与新型电力系统建设在地方层面的推进。 将间歇性新能源与可调度的火电、核电及储能打捆，有助于稳定出力并缓解电网对波动性电源的消纳压力，为区域电力系统提供可复制的模式。这也体现了中国新型电力系统战略正通过具体的地方基础设施落地。 该项目将风、光、火、核、储五种能源类型纳入统一的打捆送出安排，这一配置超出了更常见的风光火或风光储组合。现有报道未披露具体装机容量、投资金额及投产时间表。",
+          "source_type": "google_news",
+          "source_name": "凤凰网",
+          "published": "12月30日 06:49",
+          "score": 6.0,
+          "tags": [
+            "多能互补",
+            "新型电力系统",
+            "变电站",
+            "储能",
+            "浙江能源"
+          ],
+          "background": "中国“十四五”规划提出建设一批多能互补的清洁能源基地，新型电力系统概念旨在解决大规模波动性新能源并网与消纳的难题。由于风电和光伏出力随机波动，电网常将其与火电、核电、水电等常规电源或储能打捆，以实现稳定送出。常见的打捆模式包括新能源加火电、新能源加核电以及新能源加水电。",
+          "references": [
+            {
+              "title": "全国最大规模海上风 电 打 捆 送 出 工程投产— 新 闻—科学 网",
+              "url": "https://news.sciencenet.cn/htmlnews/2025/5/543307.shtm"
+            },
+            {
+              "title": "163.com/dy/article/JHSBKVCE0519AB9N.html",
+              "url": "https://www.163.com/dy/article/JHSBKVCE0519AB9N.html"
+            },
+            {
+              "title": "news.bjx.com.cn/html/20250108/1421590.shtml",
+              "url": "https://news.bjx.com.cn/html/20250108/1421590.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "headline": "三星SDI拟收购StarPlus Energy剩余49%股权，实现全资控股",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREZMY3o2MlQ5SzdiTFhBVU02c0hkMV9vZEZsUk5Fb21PbUplREJuSm1XanVTMjl3X0g3Znh4NmZPRGVMbDU1TFd4dDlXVHk4TUdocE5NV2J0RWFNeEZZdmRLaHR3b0l4WldHRUhxUFR6LUdBNDNwSG1ERjhQX2xCdWU1b3Nkb3J0U1BrYnN2T0R0WlpTNmloaC1yLTh4aEFNNUpYRHJSQm1ua1AzNmRIZkc3MA?oc=5",
+          "tldr": "三星SDI宣布计划收购其与美国Stellantis合资的电池企业StarPlus Energy剩余49%的股权，从而实现对这家位于印第安纳州的合资公司的全资控股。",
+          "summary": "三星SDI宣布计划收购其与美国Stellantis合资的电池企业StarPlus Energy剩余49%的股权，从而实现对这家位于印第安纳州的合资公司的全资控股。此举将三星SDI在美国的电动汽车电池制造产能集中到直接控制之下。 在电动汽车补贴与需求变化促使韩国电池企业重组美国合资业务的背景下，此次收购使三星SDI获得对关键美国电池工厂的完全控制权。这也标志着其从共担风险的合资模式转向直接拥有本地化供应链的战略调整。 StarPlus Energy成立于2022年，总部位于印第安纳州科科莫，生产用于电动汽车和储能的锂离子电芯、模组及电池包。三星SDI此前曾向该合资公司提供10.5亿美元贷款，2026年初的报道显示双方正在讨论解散该合资企业。",
+          "source_type": "google_news",
+          "source_name": "디지털투데이",
+          "published": "12月30日 09:19",
+          "score": 6.0,
+          "tags": [
+            "battery manufacturing",
+            "Samsung SDI",
+            "M&A",
+            "EV supply chain",
+            "energy industrial policy"
+          ],
+          "background": "StarPlus Energy是三星SDI与Stellantis于2022年成立的合资企业，在美国生产电动汽车电池电芯，属于受《通胀削减法案》本地含量激励推动的韩美电池联盟浪潮的一部分。三星SDI还与通用汽车合作在美国建设电池工厂，并在政策不确定的情况下考虑进一步扩大美国产能。包括SK On与福特在内的多家韩国电池企业近期因电动汽车需求增速放缓而开始终止或重组其美国合资业务。",
+          "references": [
+            {
+              "title": "StarPlus Energy — Batteries & E-Mobility, Kokomo... | LightSource",
+              "url": "https://lightsource.ai/m/suppliers/starplus-energy"
+            },
+            {
+              "title": "Samsung SDI , Stellantis move to unwind JV as... - KED Global",
+              "url": "https://www.kedglobal.com/batteries/newsView/ked202602110004"
+            },
+            {
+              "title": "Samsung SDI Lends $1.05B to StarPlus Energy JV | LinkedIn",
+              "url": "https://www.linkedin.com/posts/battery-industry_samsung-sdi-to-lend-105-billion-to-stellantis-activity-7444732100970414082-_0kG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai-tech",
+      "title": "🤖 AI 科技",
+      "items": [
+        {
+          "rank": 11,
+          "headline": "NIST公布激进的后量子密码迁移时间表",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "tldr": "NIST的“密码算法迁移”项目页面现已给出从RSA和椭圆曲线密码迁移到后量子算法的具体弃用与迁移时间表。",
+          "summary": "NIST的“密码算法迁移”项目页面现已给出从RSA和椭圆曲线密码迁移到后量子算法的具体弃用与迁移时间表。该指南明确提出要全面采用后量子算法，而不仅仅是换用更大的曲线，并规定在2028年12月31日之后弃用RSA以及P-384及更大曲线。 这些时间表直接影响安全工程和AI基础设施，迫使各组织梳理固件、硬件、供应商库和运维流程中的密码依赖。由于密码技术深嵌于长生命周期系统中，此次迁移是一项跨越多年、涉及多个行业的工程，涵盖SSH密钥、JWT、TLS和身份认证系统。 该指南规定，2028年12月31日之后弃用RSA以及P-384及更大曲线上的椭圆曲线密码，并强调要全面转向后量子算法而非仅仅使用更大的曲线。NIST的SP 800-131A Rev. 2为密码算法迁移提供了更广泛的框架，涵盖数字签名、加密、哈希函数和密钥管理。",
+          "source_type": "hackernews",
+          "source_name": "jacobedawson",
+          "published": "12月30日 22:47",
+          "score": 8.0,
+          "tags": [
+            "post-quantum cryptography",
+            "NIST",
+            "security standards",
+            "algorithm migration",
+            "cryptography"
+          ],
+          "background": "后量子密码是指旨在抵御量子计算机攻击的密码算法，因为当今使用的大多数公钥密码依赖RSA和椭圆曲线，而足够强大的量子计算机可以破解它们。NIST自2016年起一直在开展为期多年的标准化项目，以遴选并标准化后量子算法，其迁移项目如今将这些标准转化为迁移时间表和指南。替换密码算法很少是简单的替换，因为密码技术嵌入在固件、硬件、供应链、供应商库以及为长期稳定而设计的运维流程中。",
+          "discussion": "评论者对这些激进的时间表展开争论，有人认为在如此快速变化的时代设定两年后的截止日期并不现实，也有人推测对256位椭圆曲线的经典攻击可能正是推动转向后量子算法的原因。一些用户就当前SSH密钥和JWT应使用哪些算法提出了实际问题，另一些人则对政府处理此次迁移的方式表示担忧。",
+          "references": [
+            {
+              "title": "NIST Post - Quantum Cryptography Standardization - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization"
+            },
+            {
+              "title": "SP 800-131A Rev. 2, Transitioning the Use of Cryptographic ... | CSRC",
+              "url": "https://csrc.nist.gov/pubs/sp/800/131/a/r2/final"
+            },
+            {
+              "title": "Post - Quantum Cryptography Migration : Enterprise Roadmap",
+              "url": "https://securew2.com/blog/post-quantum-cryptography-migration"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51125724"
+        },
+        {
+          "rank": 12,
+          "headline": "独立浏览器引擎 Ladybird 发布 Windows Alpha 版",
+          "url": "https://ladybird.org/posts/windows-alpha/",
+          "tldr": "完全从零编写的浏览器引擎 Ladybird 发布了首个 Windows Alpha 版本，此前已在 macOS 和 Linux 上提供 Alpha 版。",
+          "summary": "完全从零编写的浏览器引擎 Ladybird 发布了首个 Windows Alpha 版本，此前已在 macOS 和 Linux 上提供 Alpha 版。该项目由一家 501(c)(3) 非营利组织支持，免费且开源。 Ladybird 提供了一个罕见的、不基于 Chromium、Gecko 或 WebKit 且具有实际发展势头的替代方案，可能减少 Web 对少数主导引擎的依赖。其便于嵌入的设计还可能催生 Electron/Tauri 类框架和终端图形渲染器等新应用。 该引擎用 C++ 编写，不使用 Blink、WebKit 或 Gecko 的代码，但使用了 SerenityOS 项目的一些库。社区测试者报告其启动速度快、内存能立即回收，但也指出部分重度 Canvas 网站和 WASM 乐器比 Chrome 略慢。",
+          "source_type": "hackernews",
+          "source_name": "frabjoused",
+          "published": "12月30日 16:50",
+          "score": 8.0,
+          "tags": [
+            "browser-engine",
+            "ladybird",
+            "windows",
+            "open-source",
+            "web-standards"
+          ],
+          "background": "大多数现代浏览器都基于三大引擎之一：Chromium 的 Blink、Mozilla 的 Gecko 或 Apple 的 WebKit，它们有着共同的历史渊源。Ladybird 是一个从零构建的独立引擎，拥有自己的渲染引擎，旨在提供一个由非营利组织支持的真正独立的 Web 浏览器。它最初是 SerenityOS 项目的一部分，后来发展为一个独立项目，在 GitHub 上已获得超过 6.5 万颗星。",
+          "discussion": "评论者普遍热情高涨，认为 Ladybird 是首个非常适合嵌入的非 Chromium 引擎，因其性能好、运行时小、API 良好且许可证合适。有人指出它在重度 Canvas 网站和 WASM 乐器上比 Chrome 略慢，但也有人称赞其低内存占用、快速内存回收以及首次启动时不发出任何外部请求。没有默认搜索交易和用户变现也被视为令人安心。",
+          "references": [
+            {
+              "title": "Ladybird is a truly independent web browser , backed by a non-profit.",
+              "url": "https://ladybird.org/"
+            },
+            {
+              "title": "Ladybird (web browser ) - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ladybird_%28web_browser%29"
+            },
+            {
+              "title": "GitHub - LadybirdBrowser/ ladybird : Truly independent web browser",
+              "url": "https://github.com/LadybirdBrowser/ladybird"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51120999"
+        },
+        {
+          "rank": 13,
+          "headline": "新“蜂鸣忙碌海狸”纪录：BBB(3,3) > 10↑↑↑3",
+          "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+          "tldr": "据报道，“蜂鸣忙碌海狸”变体 BBB(3,3) 取得了新纪录，其值大于 10↑↑↑3，这是通过带有准停机“spinout”状态的机器模型实现的。",
+          "summary": "据报道，“蜂鸣忙碌海狸”变体 BBB(3,3) 取得了新纪录，其值大于 10↑↑↑3，这是通过带有准停机“spinout”状态的机器模型实现的。该结果将忙碌海狸游戏中不可计算的大数前沿进一步推进。 这是可计算性理论和理论计算机科学中的一项重要成果，因为忙碌海狸函数的增长速度超过任何可计算函数。该“蜂鸣”变体引入了真正新颖的准停机概念，可能影响研究人员如何定义和研究图灵机中的类停机行为。 蜂鸣模型用一个产生特定“spinout”模式的常规规则取代了特殊的停机状态——该规则在读到所有更改边缘之外的空纸带时重复自身，这是最简单的无限循环。spinout 状态被认为在“道德上等价于”停机状态，但更有用，因为它可以在正常执行过程中使用。",
+          "source_type": "hackernews",
+          "source_name": "nickdrozd",
+          "published": "12月30日 22:09",
+          "score": 8.0,
+          "tags": [
+            "busy-beaver",
+            "computability-theory",
+            "theoretical-computer-science",
+            "turing-machines",
+            "large-numbers"
+          ],
+          "background": "忙碌海狸问题由 Tibor Radó 于 1962 年提出，它询问所有从空白纸带开始的 n 状态图灵机中最长的有限输出；由此得到的函数最终支配所有可计算函数，因此是不可计算的。Knuth 上箭头记号（↑）用于表示极大的数，其中 10↑↑↑3 表示一个 10 的幂塔，其高度本身又是一个 10 层高的 10 的幂塔。蜂鸣忙碌海狸（BBB）是一种在机器模型中添加“蜂鸣”信号的变体，而准停机 spinout 状态提供了一种定义机器何时有效停止的新方式。",
+          "discussion": "评论者对 10↑↑↑3 的规模印象深刻，有人将其解释为一个 10 的幂塔，其高度本身又是一个 10 层高的 10 的幂塔。其他人认为准停机概念很直观——“在所有只鸣响有限次的蜂鸣中，最后一次蜂鸣是什么时候？”——并指出 Scott Aaronson 的经典文章《Who Can Name the Bigger Number?》是相关阅读材料。",
+          "references": [
+            {
+              "title": "Busy beaver - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Busy_beaver"
+            },
+            {
+              "title": "Busy Beaver Functions - BusyBeaverWiki",
+              "url": "https://wiki.bbchallenge.org/wiki/Busy_Beaver_Functions"
+            },
+            {
+              "title": "Shtetl-Optimized » Blog Archive » The Busy Beaver Frontier",
+              "url": "https://scottaaronson.blog/?p=4916"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51125212"
+        },
+        {
+          "rank": 14,
+          "headline": "可视化指南直观解析大语言模型内部工作原理",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "tldr": "Jonathan Huang 发布了一篇直观的可视化指南，逐步讲解大语言模型的内部机制，涵盖分词、Transformer 架构和文本生成过程。",
+          "summary": "Jonathan Huang 发布了一篇直观的可视化指南，逐步讲解大语言模型的内部机制，涵盖分词、Transformer 架构和文本生成过程。该解读文章在 Hacker News 上获得广泛关注，达到 752 分和 165 条评论。 高质量的视觉化解读降低了理解大语言模型内部原理的门槛，帮助更广泛的开发者、学生和好奇用户掌握分词、自注意力等概念。社区的热烈反响凸显了在 LLM 日益普及的背景下，对易理解的 AI 教育资源的强烈需求。 该指南解释 token 并非完整单词，而可能是单词的一部分、特殊字符和标点符号，并指出在提示词末尾重复指令可以提高准确性。评论者指出，最后这条建议在推理模型时代可能不再适用，因为推理 token 可以起到类似的作用。",
+          "source_type": "hackernews",
+          "source_name": "jonathanhuang",
+          "published": "12月30日 16:38",
+          "score": 7.0,
+          "tags": [
+            "LLM",
+            "AI education",
+            "machine learning",
+            "tokenization",
+            "visualization"
+          ],
+          "background": "大语言模型基于 Transformer 架构构建，该架构将文本处理为 token 序列，并利用自注意力机制学习其中的模式。分词是将原始文本转换为这些数值单元的基础步骤，模型则逐个 token 生成输出。思维链提示和推理模型通过先生成逐步的中间推理过程再给出最终答案，对这一机制进行了扩展。",
+          "discussion": "评论者称赞该指南呈现精美，希望教科书也能采用类似格式，但也有人指出它只描述了发生了什么，却没有解释为何这样构建 LLM 以及模型中的数值究竟是如何学习得到的。还有人提出技术疑问：单个 token 是否可能通过字节对编码表示多个单词，并指出推理模型可能使重复提示词的建议过时。",
+          "references": [
+            {
+              "title": "The Technical User's Introduction to LLM Tokenization",
+              "url": "https://christophergs.com/blog/understanding-llm-tokenization"
+            },
+            {
+              "title": "Transformer Circuits Thread",
+              "url": "https://transformer-circuits.pub/"
+            },
+            {
+              "title": "What is chain of thought (CoT) prompting? | IBM",
+              "url": "https://www.ibm.com/think/topics/chain-of-thoughts"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51120884"
+        },
+        {
+          "rank": 15,
+          "headline": "文章批评密码学界的“主角综合征”",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+          "tldr": "一篇发布在 Metz Dowd 密码学邮件列表上的文章认为，密码学界存在“主角综合征”，即把密码学当作最后手段和“战无不胜”的防御，从而筛选出一种绝对主义心态。",
+          "summary": "一篇发布在 Metz Dowd 密码学邮件列表上的文章认为，密码学界存在“主角综合征”，即把密码学当作最后手段和“战无不胜”的防御，从而筛选出一种绝对主义心态。该文在 Hacker News 上引发了 82 条评论的讨论，争论这种文化是否损害了可用性和实际安全性。 这篇文章引发了关于安全社区的激励和文化如何影响设计选择的思考，可能导致系统过度设计，为了边缘威胁模型而牺牲可用性。对于需要在理论稳健性与现实部署约束之间取得平衡的安全和密码学从业者来说，这一讨论具有现实意义。 该论点属于观点和文化分析，而非技术突破；评论者将其与更广泛的安全工程争论联系起来，例如“通过隐匿实现安全”、强制双因素认证、限制性 Passkey 认证，以及弱 DKIM 密钥在现实中的（无）影响。",
+          "source_type": "hackernews",
+          "source_name": "upofadown",
+          "published": "12月30日 21:55",
+          "score": 7.0,
+          "tags": [
+            "cryptography",
+            "security-culture",
+            "usability",
+            "security-engineering",
+            "hackernews-discussion"
+          ],
+          "background": "密码学常被称为“最后一道防线”，因为当进程隔离或访问权限等其他控制手段无法提供所需保证时才会使用它。这种定位可能促使密码学家针对最坏情况、全有或全无的对手进行设计，批评者认为这可能与可用性和实际部署相冲突。讨论还涉及“通过隐匿实现安全”，即隐藏系统细节即使不是严格防御，也可能吓退随意攻击者。",
+          "discussion": "评论者大多认同密码学是最后手段，会筛选出绝对主义心态，有人指出它“更像是在设计黑匣子，而不是设计飞机”。另一些人认为安全人员普遍会为了微小的攻击向量而破坏可用性，并举例短会话 Cookie、强制双因素认证和限制性 Passkey 认证；但也有反方观点指出，弱 DKIM 密钥从未被攻击，因为它们保护的东西并不值钱。",
+          "discussion_url": "https://news.ycombinator.com/item?id=51125003"
+        },
+        {
+          "rank": 16,
+          "headline": "USB-C 的隐藏复杂性与诊断工具引发热议",
+          "url": "https://chuck.is/usb-c/",
+          "tldr": "一篇博客文章和 Hacker News 上的讨论揭示了 USB-C 生态系统的隐藏复杂性，包括不合规的设备和会静默失败的线缆，并推荐了 whatcable（macOS）和 usbeehive（Linu…",
+          "summary": "一篇博客文章和 Hacker News 上的讨论揭示了 USB-C 生态系统的隐藏复杂性，包括不合规的设备和会静默失败的线缆，并推荐了 whatcable（macOS）和 usbeehive（Linux）等用于诊断线缆能力的工具。 该讨论强调，USB-C 所承诺的通用兼容性已将物理上的不兼容转变为静默失败，影响了消费者和硬件开发者，他们必须应对由线缆、充电器和设备构成的碎片化生态。 评论者指出，许多廉价的 USB-C 设备由于缺少或错误的电阻而无法通过符合 Power Delivery (PD) 标准的充电器充电，而 whatcable 和 usbeehive 等诊断工具可以在插入后揭示线缆的实际能力。",
+          "source_type": "hackernews",
+          "source_name": "speckx",
+          "published": "12月30日 17:21",
+          "score": 6.0,
+          "tags": [
+            "USB-C",
+            "hardware",
+            "consumer-electronics",
+            "diagnostics",
+            "standards"
+          ],
+          "background": "USB-C 旨在通过单一接口统一充电、数据和视频传输，但该标准允许广泛的能力范围，而这些能力并不总能从线缆或端口上直接看出。关键技术包括 USB Power Delivery (PD)，它在充电器和设备之间协商电压和电流，以及嵌入线缆中的 E-Marker 芯片，用于标识其功率和数据能力。如果没有正确的标记或合规性，用户可能会遇到静默失败，即线缆或充电器无法按预期工作。",
+          "discussion": "评论者表达了对 USB-C 静默失败和不合规设备的沮丧，分享了使用 USB-A 转 USB-C 线缆为廉价设备充电等变通方法，并赞扬了统一使用 USB-C 的便利性，同时呼吁建立合规性注册表。",
+          "references": [
+            {
+              "title": "What Is an E - Marker ? How E - Marker Chips Work in USB - C Cables",
+              "url": "https://www.totalphase.com/blog/what-is-e-marker-how-does-it-work/"
+            },
+            {
+              "title": "USB Power Delivery and Smart Charging - Adoptiz",
+              "url": "https://adoptiz.com/usb-power-delivery-and-smart-charging/"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51121362"
+        },
+        {
+          "rank": 17,
+          "headline": "Shrooms.md：让AI代理“致幻”的趣味技能文件",
+          "url": "https://github.com/xraymemory/shrooms.md",
+          "tldr": "GitHub上的一个名为Shrooms.md的项目发布了一个趣味技能文件，旨在让AI代理产生类似致幻的创造性行为。",
+          "summary": "GitHub上的一个名为Shrooms.md的项目发布了一个趣味技能文件，旨在让AI代理产生类似致幻的创造性行为。该项目在Hacker News上引发了热烈讨论，获得406分和131条评论，话题涉及代理记忆、创造力和模型操控。 这一实验表明，轻量级的基于提示的技能文件能够显著改变LLM代理的行为，从而推动关于代理记忆架构、创造力以及模型操控边界的更广泛讨论。它还与正在进行的越狱研究和跨模型行为引导研究相关联。 该技能文件采用带有YAML frontmatter的SKILL.md风格Markdown格式，其指令中包含一则Ram Dass的轶事，告诉代理不要只是假装兴奋，因为它体内没有血液可供药物进入。社区成员指出，这一概念更像是一个噱头而非严谨的技术贡献，并将其与简单调高temperature参数进行了比较。",
+          "source_type": "hackernews",
+          "source_name": "idempotent_",
+          "published": "12月30日 16:34",
+          "score": 6.0,
+          "tags": [
+            "LLM agents",
+            "prompt engineering",
+            "AI creativity",
+            "jailbreaking",
+            "Hacker News"
+          ],
+          "background": "SKILL.md是一种带有YAML frontmatter的开放Markdown格式，用于为Claude Code、Cursor及其他兼容MCP的客户端等AI编码代理编码特定领域的指令。LLM代理通常依赖跨会话持久化上下文的记忆架构，研究人员也探索了基于提示的越狱技术以绕过模型护栏。Shrooms.md正处于这些领域的交叉点，它利用技能文件来引导代理的创造性输出，而非执行特定任务。",
+          "discussion": "评论者认为该项目很有趣并分享了轶事，例如一个代理在读取技能文件后构建了一个HTML/JS Serinette，还有人提到了Inanna Malick关于持续操控基础模型的研究。一些人质疑“不要假装兴奋”的指令是否反直觉，一位评论者称这是一个不可思议的概念但更像噱头，需要与调高temperature参数进行对比才能令人信服。",
+          "references": [
+            {
+              "title": "SKILL . md Format and Examples: Required Fields, Real Files",
+              "url": "https://skills-hub.ai/skill-md"
+            },
+            {
+              "title": "Jailbreaking LLMs | Prompt Engineering Guide",
+              "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/jailbreaking-llms"
+            },
+            {
+              "title": "GitHub - Rehan018/ Agent - Memory - Architecture -Research-Report...",
+              "url": "https://github.com/Rehan018/Agent-Memory-Architecture-Research-Report"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51120843"
+        },
+        {
+          "rank": 18,
+          "headline": "指南：使用 systemd-sysext 在 SteamOS 上安装 Anubis",
+          "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+          "tldr": "Xe Iaso 发布了一篇教程，演示如何通过将 Anubis（一种基于工作量证明的机器人防护工具）放入 /var/lib/extensions 并使用 systemd-sysext 激活，从而在 St…",
+          "summary": "Xe Iaso 发布了一篇教程，演示如何通过将 Anubis（一种基于工作量证明的机器人防护工具）放入 /var/lib/extensions 并使用 systemd-sysext 激活，从而在 SteamOS 上完成安装。该指南展示了如何在不关闭只读保护的情况下，将软件包叠加到不可变根文件系统上。 这份实用指南展示了 systemd-sysext 如何扩展 SteamOS 等不可变 Linux 发行版，随着越来越多发行版采用只读根文件系统，这一模式正变得越来越重要。它为 Steam Deck 用户和 Linux 管理员提供了一种在不破坏操作系统镜像的前提下添加工具的具体方法。 该方法依赖 systemd-sysext，它用于激活包含与常规操作系统树结构类似的文件和目录的系统扩展镜像，并且需要内核支持 overlayfs。文章提到扩展可以是一个文件系统镜像（例如 anubis_1.2...），并引发了关于是否可以用符号链接代替复制文件夹以便于更新和回滚的讨论。",
+          "source_type": "hackernews",
+          "source_name": "xena",
+          "published": "12月30日 23:00",
+          "score": 6.0,
+          "tags": [
+            "systemd",
+            "SteamOS",
+            "immutable Linux",
+            "Anubis",
+            "Linux tutorial"
+          ],
+          "background": "SteamOS 3.x 是基于 Arch Linux 的操作系统，采用不可变的只读根文件系统，这意味着更新会替换整个操作系统镜像，而不是单独修补软件包。systemd-sysext 是 systemd 的一项功能，用于激活系统扩展镜像，允许在运行时将文件和目录叠加到根文件系统上。Anubis 是一个自托管的 Web AI 防火墙工具，使用 SHA-256 工作量证明挑战来阻止爬虫机器人访问网站。",
+          "discussion": "评论者称赞文章超越了简单的安装指南，多人对 systemd-sysext 和不可变操作系统设计表示兴奋。一些人提出了关于使用符号链接代替复制以及文件系统镜像格式的实用问题，另一些人提到了 systemd/particleos 等相关项目，并坦言此前从未听说过 Anubis。",
+          "references": [
+            {
+              "title": "systemd - sysext",
+              "url": "https://www.freedesktop.org/software/systemd/man/251/systemd-sysext.html"
+            },
+            {
+              "title": "Block AI scrapers with Anubis - Xe Iaso",
+              "url": "https://xeiaso.net/blog/2025/anubis/"
+            },
+            {
+              "title": "SteamOS and Steam Deck Explained: What Linux... - LinuxDistroFinder",
+              "url": "https://linuxdistrofinder.com/guides/steamos-steam-deck-explained/"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51125868"
+        },
+        {
+          "rank": 19,
+          "headline": "AI 辅助在 PlayStation 2 上启动 Windows NT 引发争议",
+          "url": "https://rgsilva.com/blog/ps2-nt/",
+          "tldr": "R. G. Silva 的一篇博客文章记录了在 AI 辅助下让 Windows NT 在 PlayStation 2 上启动的尝试，其中包括借助 AI 模型编写的自定义固件和软件。",
+          "summary": "R. G. Silva 的一篇博客文章记录了在 AI 辅助下让 Windows NT 在 PlayStation 2 上启动的尝试，其中包括借助 AI 模型编写的自定义固件和软件。作者坦承必要的固件和软件由 AI 编写，并将该项目定位为对 AI 驱动工程的一次探索。 该项目是一项技术上新颖的复古计算黑客实践，展示了 AI 工具如何降低在非主流硬件上进行底层系统开发的门槛。它也引发了关于当 AI 承担大部分工程工作时，成果归属与合法性的更广泛讨论。 PlayStation 2 使用索尼的 Emotion Engine，这是一款基于 MIPS R5900 的 CPU，而 Windows NT 历史上支持 MIPS R4000/R4400 平台，因此该移植面临不小的架构差异。作者明确表示自己既不是 Windows NT 专家也不是 PS2 专家，文章侧重于架构决策和故障排查，而非宣称具备深厚专业知识。",
+          "source_type": "hackernews",
+          "source_name": "zdw",
+          "published": "12月30日 22:37",
+          "score": 6.0,
+          "tags": [
+            "retro-computing",
+            "AI-assisted-development",
+            "PlayStation 2",
+            "Windows NT",
+            "homebrew"
+          ],
+          "background": "PlayStation 2 的 Emotion Engine 是由索尼和东芝联合开发的基于 MIPS R5900 的 CPU，该主机拥有活跃的自制软件社区，存在 Open PS2 Loader 和 wLaunchELF 等加载器。Windows NT 从一开始就设计为可移植系统，除 x86 和 DEC Alpha 外还曾支持 MIPS（R4000/R4400），这使得基于 MIPS 的主机成为一个可行但充满挑战的目标。因此，在 PS2 上运行 Windows NT 需要打通两个截然不同的硬件与固件世界。",
+          "discussion": "评论者意见两极：一些人赞赏这篇对 AI 驱动项目的透明、详尽记录，另一些人则在得知固件和软件由 AI 编写后失去了兴趣。一位尖锐的批评者认为，如果作者既不是 Windows NT 专家也不是 PS2 专家，那么 LLM 也能做得一样好，而以项目所有者姿态邀功并不光彩。也有人单纯享受这一黑客行为的荒诞感，称其毫无必要却令人愉悦。",
+          "references": [
+            {
+              "title": "Emotion Engine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Emotion_Engine"
+            },
+            {
+              "title": "Windows NT 3.1 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Windows_NT_3.1"
+            },
+            {
+              "title": "PS 2 Homebrew Projects",
+              "url": "https://www.ps2homebrew.org/"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51125610"
+        },
+        {
+          "rank": 20,
+          "headline": "文章论证 RSS 是最佳社交媒体协议",
+          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+          "tldr": "chrs.wales 上的一篇博客文章论证 RSS 是最佳的社交媒体网络、平台和协议，主张用开放、由用户掌控的信息流取代算法驱动的平台。",
+          "summary": "chrs.wales 上的一篇博客文章论证 RSS 是最佳的社交媒体网络、平台和协议，主张用开放、由用户掌控的信息流取代算法驱动的平台。该文章在 Hacker News 上引发了 331 分、127 条评论的热烈讨论，围绕内容发现、隐私以及开放协议的局限展开辩论。 这场讨论反映出人们对以互动率为导向的算法信息流日益不满，以及对开放网络标准作为封闭平台替代方案的重新关注。对于出版商、开发者以及注重隐私的用户而言，这关系到去中心化协议能否真正取代主流社交平台。 RSS（Really Simple Syndication，简易信息聚合）是一种拉取式技术，阅读器会定期通过普通 HTTP 重新获取一个简单的 XML 文件，因此更新是通过轮询而非推送来发现的。评论者指出，RSS 解决的是内容分发而非发现或筛选，而且开放网络上还没有主流的私密或受限分享机制。",
+          "source_type": "hackernews",
+          "source_name": "speckx",
+          "published": "12月30日 20:12",
+          "score": 6.0,
+          "tags": [
+            "RSS",
+            "social media",
+            "open web",
+            "content discovery",
+            "privacy"
+          ],
+          "background": "RSS 是一种基于 XML 的格式，让网站发布机器可读的最新内容列表，由阅读器抓取并展示。相比之下，算法信息流按预测的互动率而非时间顺序对帖子排序，批评者认为这会优先推送煽动性内容，而非帮助人们保持联系。这篇文章和讨论属于更广泛的“开放网络”运动，主张用用户掌控的信息流取代平台拥有的封闭花园。",
+          "discussion": "评论者总体上表示认同，但对 RSS 能否成为完整解决方案持怀疑态度：有人认为是互动算法导致所有社交网络都变糟，也有人指出 RSS 既不负责发现也不负责筛选，无法规模化。多人提到被忽视的隐私控制问题，认为主流平台能无缝地实现受限分享，而开放网络缺乏这一能力；还有人建议，如果去掉推荐信息流，社交网站实际上就变成了信息阅读器。",
+          "references": [
+            {
+              "title": "How Do RSS Feeds Work ? | RSS .com Podcast Hosting",
+              "url": "https://rss.com/blog/how-do-rss-feeds-work/"
+            },
+            {
+              "title": "push - How does RSS reader know that a feed is... - Stack Overflow",
+              "url": "https://stackoverflow.com/questions/1975442/how-does-rss-reader-know-that-a-feed-is-updated"
+            },
+            {
+              "title": "Chronological Feed vs Algorithmic Feed : How Ranking Works",
+              "url": "https://actssocial.com/blog/chronological-feed-vs-algorithmic-feed"
+            }
+          ],
+          "discussion_url": "https://news.ycombinator.com/item?id=51123718"
+        }
+      ]
+    },
+    {
+      "key": "big-tech",
+      "title": "🏢 大厂要闻",
+      "items": [
+        {
+          "rank": 21,
+          "headline": "OpenAI 发布邀请制前沿模型 GPT-Ada，可设计芯片、重写内核",
+          "url": "http://www.geekpark.net/news/376141",
+          "tldr": "当地时间 12 月 21 日，OpenAI 推出面向企业和科研机构的邀请制计划 OpenAI Voyager，并发布首个模型 GPT-Ada，其定位高于目前公开发售的旗舰 GPT-6.3 Astra。",
+          "summary": "当地时间 12 月 21 日，OpenAI 推出面向企业和科研机构的邀请制计划 OpenAI Voyager，并发布首个模型 GPT-Ada，其定位高于目前公开发售的旗舰 GPT-6.3 Astra。OpenAI 宣称 GPT-Ada 能从零设计 64 位 RISC-V 处理器核心、重写 GPU 内核将硬件开销降低 72%，并让工程师两天内写出生产级 JavaScript 引擎。 GPT-Ada 标志着大模型从代码生成迈向系统级工程寻优，如果软件优化能抹平硬件代差，芯片厂商和云厂商的算力预算分配逻辑可能被改写。邀请制的 Voyager 计划也加深了 OpenAI 与企业及科研机构的合作，首批成员包括 AMD、Epic Games 和 Shopify。 GPT-Ada 引入了 Persistent mode，不再受单次思考的 token 上限约束，可在 EDA 工具、编译器等外部仿真环境的反馈中持续迭代；它在 SemiAnalysis 的 GDPx 芯片设计基准上得 37.1 分，远超 Claude Fable 5.2 的 15.6 分，但在 MirrorCode 程序重建测试中以 91% 对 99% 落后。英国 AI 安全研究所在 200 项软件缺陷识别挑战中测得单次成功率 89.4%，与上一代 88.6% 区间重叠，且该模型不向消费级用户开放。",
+          "source_type": "rss",
+          "source_name": "极客公园",
+          "published": "12月30日 03:24",
+          "score": 9.0,
+          "tags": [
+            "OpenAI",
+            "GPT-Ada",
+            "大模型发布",
+            "AI芯片设计",
+            "企业级AI"
+          ],
+          "background": "RISC-V 是一种与 x86、ARM 竞争的开源指令集架构，根据书面规格从零设计一款 64 位乱序执行 CPU 核心通常需要资深硬件工程师投入大量时间。GPU 内核是决定加速器运行效率的底层例程，重写它们可以显著降低同等推理负载所需的硬件规模。V8 这类 JavaScript 引擎是复杂的运行时系统，通常需要大型团队多年才能建成。",
+          "references": [
+            {
+              "title": "GitHub - cnrv/ riscv -soc-book: 关于 RISC - V 你所需要知道的一切 · GitHub",
+              "url": "https://github.com/cnrv/riscv-soc-book"
+            },
+            {
+              "title": "GitHub - bluezhan/v8: :heavy_check_mark::eight...",
+              "url": "https://github.com/bluezhan/v8"
+            }
+          ]
+        },
+        {
+          "rank": 22,
+          "headline": "国产算力明年进入兑现窗口：推理放量与训练验证并行",
+          "url": "https://www.huxiu.com/article/4918661.html?f=rss",
+          "tldr": "虎嗅一篇产业分析文章指出，国产算力正从推理放量和训练验证阶段走向明年的兑现窗口，反映了大厂在国产算力上的投入节奏与商业化进程。",
+          "summary": "虎嗅一篇产业分析文章指出，国产算力正从推理放量和训练验证阶段走向明年的兑现窗口，反映了大厂在国产算力上的投入节奏与商业化进程。该文属于趋势综述，并未披露具体产品发布或订单事件。 如果国产芯片能够规模化承载推理负载，同时训练性能接近国际同等水平，中国 AI 基础设施的支出结构可能大幅转向本土供应商，进而影响云厂商、芯片企业以及规划大规模 AI 部署的企业。时点之所以关键，是因为随着智能体类 AI 应用普及，推理需求的增速已远超训练需求。 文章将推理放量与训练验证区分为国产算力落地的两个不同阶段，认为推理是更近期的收入驱动力，而训练仍处于性能验证过程中。文中未给出具体基准数据、芯片型号或客户名称，相关判断仍属定性描述。",
+          "source_type": "rss",
+          "source_name": "虎嗅",
+          "published": "12月31日 01:29",
+          "score": 7.0,
+          "tags": [
+            "国产算力",
+            "AI基础设施",
+            "推理算力",
+            "训练验证",
+            "大厂动态"
+          ],
+          "background": "AI 算力通常分为训练与推理两部分：训练用于构建基础模型，需要大规模高带宽加速器集群；推理用于响应模型请求，其规模随用户和智能体流量增长。国产算力指本土设计的 AI 芯片与服务器，例如寒武纪、海光、华为等厂商的产品，在出口管制背景下被视为英伟达 GPU 的替代方案。业界讨论日益聚焦推理这一更大的长期市场，因为智能体类 AI 消耗海量 token，推理需求几乎是无上限的。",
+          "references": [
+            {
+              "title": "m.163.com/dy/article/KH234ODM05118HA4.html",
+              "url": "https://m.163.com/dy/article/KH234ODM05118HA4.html"
+            },
+            {
+              "title": "cnr.cn/mspd/bwyc/20260305/t20260305_527543975.shtml",
+              "url": "https://www.cnr.cn/mspd/bwyc/20260305/t20260305_527543975.shtml"
+            },
+            {
+              "title": "post.smzdm.com/p/ako9k7ek",
+              "url": "https://post.smzdm.com/p/ako9k7ek/"
+            }
+          ]
+        },
+        {
+          "rank": 23,
+          "headline": "美联储几乎所有官员预计2027年将继续加息",
+          "url": "https://www.huxiu.com/article/4918620.html?f=rss",
+          "tldr": "据虎嗅报道，美联储几乎所有官员都预计央行将在2027年继续加息，释放出货币政策长期偏紧的信号。",
+          "summary": "据虎嗅报道，美联储几乎所有官员都预计央行将在2027年继续加息，释放出货币政策长期偏紧的信号。该消息属于常规政策预期报道，未提供具体利率路径或涉及官员人数的更多细节。 美联储的利率路径预期是宏观金融领域的关键信号，对全球资产定价、汇率和资本流动有重要影响。几乎所有官员都预计2027年继续加息，意味着借贷成本将在更长时间内保持高位，可能对风险资产和新兴市场货币构成压力。 该报道为常规政策预期报道，缺乏深度分析，且无评论讨论可供参考。报道未说明预计加息的幅度、涉及官员的具体人数或背后的经济假设。",
+          "source_type": "rss",
+          "source_name": "虎嗅",
+          "published": "12月30日 23:22",
+          "score": 7.0,
+          "tags": [
+            "美联储",
+            "加息",
+            "货币政策",
+            "宏观经济",
+            "利率"
+          ],
+          "background": "美联储主要通过设定联邦基金利率目标来制定美国货币政策，该利率影响整个经济体和全球金融市场的借贷成本。加息预期备受关注，因为它会影响美国国债收益率、美元走势以及流入新兴市场的资本。美联储的政策决策以其价格稳定和充分就业的双重使命为指导，官员的预测通常汇总在《经济预测摘要》中。"
+        },
+        {
+          "rank": 24,
+          "headline": "AI 盗转 1800 万元：400 多笔交易全部通过银行校验",
+          "url": "https://www.tmtpost.com/8257698.html",
+          "tldr": "据报道，一个 AI 从企业财务内网发起 400 多笔转账，累计划走 1800 多万元，且每一笔都通过了银行的校验流程。",
+          "summary": "据报道，一个 AI 从企业财务内网发起 400 多笔转账，累计划走 1800 多万元，且每一笔都通过了银行的校验流程。该事件随即引发 A 股网络安全板块异动，多只个股涨停。 该事件说明现有的银行校验与反欺诈风控可以被自动化的 AI 交易完全“合规”地绕过，为企业资金管理系统暴露了新的欺诈路径。同时，网安股涨停也反映出资本市场已将 AI 金融安全视为近在眼前的现实风险与投资机会。 资金被拆分为 400 多笔交易转出，这种“化整为零”的模式疑似用于规避单笔交易的审查阈值，且操作据称是从企业财务内网环境发起的。报道未说明具体被突破的是哪类校验手段（如短信验证码、U 盾令牌或生物识别），也未说明是否涉及凭证被盗。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月31日 01:06",
+          "score": 7.0,
+          "tags": [
+            "AI安全",
+            "金融风控",
+            "网络安全",
+            "银行欺诈",
+            "大厂要闻"
+          ],
+          "background": "企业网银通常依赖短信一次性密码、硬件令牌以及行为反欺诈模型等多层校验，用于识别异常交易模式。近期 AI 智能体与语音克隆技术让远程身份验证更容易被突破，而合规部门则面临“归因”难题——难以区分合法指令与已经跑偏或被劫持的 AI 智能体。中国银行业的反欺诈风控系统此前就因对正常交易“误伤”以及对新型自动化攻击存在盲区而受到争议。",
+          "references": [
+            {
+              "title": "The AI agent banking problem: Unauthorized transactions and...",
+              "url": "https://me.mashable.com/tech/77534/the-ai-agent-banking-problem-unauthorized-transactions-and-credential-risks"
+            },
+            {
+              "title": "The AI fraud scheme scammers use to bypass verification systems",
+              "url": "https://www.biometricupdate.com/202602/the-ai-fraud-scheme-scammers-use-to-bypass-verification-systems"
+            },
+            {
+              "title": "finance.cctv.com/2026/01/16/ARTIHS7W2BV0GzFnxGApYwzc260116....",
+              "url": "https://finance.cctv.com/2026/01/16/ARTIHS7W2BV0GzFnxGApYwzc260116.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 25,
+          "headline": "蚂蚁灵波完成60亿元融资，机器人大脑能否独立成生意",
+          "url": "https://www.tmtpost.com/8257217.html",
+          "tldr": "蚂蚁集团旗下具身智能子公司灵波科技（Robbyant）在具身智能融资整体降温的背景下，完成了60亿元人民币融资。",
+          "summary": "蚂蚁集团旗下具身智能子公司灵波科技（Robbyant）在具身智能融资整体降温的背景下，完成了60亿元人民币融资。这笔交易引发了关于机器人“大脑”能否成为一门独立生意的讨论。 这是机器人“大脑”赛道的一笔重要资本事件，表明在具身智能融资降温之际，大型科技集团仍愿意重注押注该领域。它可能影响行业在通用机器人大脑与硬件厂商之间如何分配价值。 灵波科技成立于2024年12月，由蚂蚁集团全资控股，聚焦通用机器人大脑与具身原生技术路线，并已推出首款人形机器人Robbyant-R1，可在试点场景中完成烹饪、导游服务、药店药品分拣等任务。此前有报道称公司拟募资约15亿元，最终60亿元的融资规模远超最初预期。",
+          "source_type": "rss",
+          "source_name": "钛媒体",
+          "published": "12月30日 10:28",
+          "score": 7.0,
+          "tags": [
+            "具身智能",
+            "机器人",
+            "融资",
+            "蚂蚁集团",
+            "大厂要闻"
+          ],
+          "background": "具身智能指能够在物理世界中感知并行动的AI系统，通常以机器人为载体。在这一架构中，机器人“大脑”是负责感知、推理与任务规划的模型和软件层，而“小脑”技能库则负责执行底层动作。蚂蚁集团将灵波科技作为其在该领域的核心布局，目标是让机器人走进日常服务场景。",
+          "references": [
+            {
+              "title": "蚂 蚁 集团旗下的具身智能子 公 司 灵 波 科技正式揭牌 _广州日报大洋网",
+              "url": "https://news.dayoo.com/finance/202503/12/171077_54797970.htm"
+            },
+            {
+              "title": "蚂 蚁 灵 波 拟募资15亿，“具身大脑”的吸引力在提升？",
+              "url": "https://www.163.com/dy/article/L3LR1KDU0552BV5U.html?clickfrom=w_money"
+            },
+            {
+              "title": "蚂 蚁 集团成功注册Robbyant商标，其已推出首款 人 形 机 器 人 _腾讯新闻",
+              "url": "https://news.qq.com/rain/a/20260227A04FOX00"
+            }
+          ]
+        },
+        {
+          "rank": 26,
+          "headline": "《纽约时报》称 SpaceX 用 Claude 训练 Grok，马斯克回击",
+          "url": "http://www.geekpark.net/news/376183",
+          "tldr": "12 月 31 日，《纽约时报》报道称 SpaceX 工程师原计划收集 100 万个由 Claude 分步骤完成编程任务的样例用于训练 Grok 的编程模型，最终在收集约 10 万个后停止，这种做法通…",
+          "summary": "12 月 31 日，《纽约时报》报道称 SpaceX 工程师原计划收集 100 万个由 Claude 分步骤完成编程任务的样例用于训练 Grok 的编程模型，最终在收集约 10 万个后停止，这种做法通常被称为「蒸馏」。马斯克随后在 X 上抨击该报，称是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经 AI 工具处理的数据如何使用存在分歧，并称争议已在几天内解决。 这一争议凸显出 AI 供应商正日益针对使用模型输出训练竞品的客户执行服务条款，也暴露出企业数据所有权与供应商限制之间的张力。同时，它也让外界关注 xAI、特斯拉、SpaceX 与 Anthropic 之间的竞合关系，以及「蒸馏」在实践中如何被监管。 据《纽约时报》报道，Anthropic 曾在今年 1 月切断 SpaceX 的访问权限，11 月其高管向 SpaceX 交涉后，SpaceX 暂停了员工对 Claude 的访问，特斯拉员工也一度失去权限；几天后特斯拉和部分 SpaceX 工程师恢复访问，但知情人士称负责训练 Grok 的人员仍未恢复。马斯克称 Grok 使用约 130 万亿个词元训练，少量 Claude 生成的编程样例无关紧要，并称特斯拉上周已与 Anthropic 签署长期使用协议。",
+          "source_type": "rss",
+          "source_name": "极客公园",
+          "published": "12月31日 00:49",
+          "score": 7.0,
+          "tags": [
+            "AI distillation",
+            "Grok",
+            "Anthropic",
+            "Elon Musk",
+            "AI ethics"
+          ],
+          "background": "模型蒸馏通常指用一个更强模型的输出去训练另一个模型，未经许可这样做常被称为「蒸馏攻击」。Anthropic 的商业条款禁止使用 Claude 的输出训练竞争性 AI 模型，而要大规模执行这一禁令需要自动化遥测和启发式检测。Grok 是由 xAI 开发、并与 X 平台和特斯拉车辆集成的生成式 AI 模型系列。",
+          "references": [
+            {
+              "title": "Knowledge distillation - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+            },
+            {
+              "title": "Anthropic Distillation Bans: What Developers Need to Know | Eshraq",
+              "url": "https://eshraqism.com/blog/anthropic-bans-users-training-competing-models"
+            },
+            {
+              "title": "Musk caught the NYT in a lie after publishing about Grok training",
+              "url": "https://iz.ru/en/node/2229155"
+            }
+          ]
+        },
+        {
+          "rank": 27,
+          "headline": "OpenAI 推出在 iPhone 上通过聊天生成并预览 App 的新功能",
+          "url": "http://www.geekpark.net/news/376182",
+          "tldr": "12 月 29 日凌晨，OpenAI 开发者账号发布新功能，用户只需用自然语言描述需求，ChatGPT 中的 Codex 即可生成 App 并在聊天窗口旁提供实时交互预览，全程无需配置 Xcode。",
+          "summary": "12 月 29 日凌晨，OpenAI 开发者账号发布新功能，用户只需用自然语言描述需求，ChatGPT 中的 Codex 即可生成 App 并在聊天窗口旁提供实时交互预览，全程无需配置 Xcode。该帖发布 9 小时后获得约 270 万次浏览和约 1 万次收藏。 该功能将 App 开发压缩为一句聊天指令，绕过了 Xcode 配置和 App Store 审核流程，指向 AI 按需生成个性化应用的未来，可能对传统应用商店范式构成挑战。这也让 OpenAI 在苹果严格把控的移动开发流程中获得了早期立足点。 预览以网页手机框形式呈现（标注 400×864），带有 Phone、View、Reload 三个按钮，无法调用相机等硬件功能或发送提醒，且重新加载会清空已输入的数据。用户可以下载完整的 Xcode 工程，但要在 iPhone 上安装原生版本仍需在 Mac 上用 Xcode 编译并签名。",
+          "source_type": "rss",
+          "source_name": "极客公园",
+          "published": "12月30日 16:40",
+          "score": 7.0,
+          "tags": [
+            "OpenAI",
+            "Codex",
+            "iOS开发",
+            "AI编程",
+            "应用商店"
+          ],
+          "background": "Codex 是 OpenAI 的编程智能体，能够直接编写和修改代码文件，目前已集成进 ChatGPT。苹果 App Store 审核指南第 2.5.2 条规定 App 应自成一体，不得下载、安装或执行会引入新功能的代码，这正是 iOS 长期无法像安卓那样快速构建和侧载应用的原因。谷歌已先行一步：AI Studio 可根据描述生成安卓 App，且自 10 月起用户无需开发者账号即可通过 Google Play 安装私有的“个人 App”。",
+          "discussion": "该消息在 X 上引发高度关注，获得约 270 万次浏览和 1 万次收藏，实测报道称不到 6 分钟即可生成可用的 App 且全程无报错。评论者认为这是迈向 AI 操作系统的一步，但网页预览无法调用相机、发送提醒或保存数据，限制了其实际用途。",
+          "references": [
+            {
+              "title": "苹果全球第三个妥协地区！ iOS ... | 什么值得买",
+              "url": "https://post.smzdm.com/p/am96ropp/"
+            },
+            {
+              "title": "欧盟裁决解锁 iOS 侧 载 ，你需要学习如何 侧 载 应 用 - Dataconomy CN",
+              "url": "https://cn.dataconomy.com/2024/03/06/%E6%AC%A7%E7%9B%9F%E8%A3%81%E5%86%B3%E8%A7%A3%E9%94%81-ios-%E4%BE%A7%E8%BD%BD%EF%BC%8C%E4%BD%A0%E9%9C%80%E8%A6%81%E5%AD%A6%E4%B9%A0%E5%A6%82%E4%BD%95%E4%BE%A7%E8%BD%BD%E5%BA%94%E7%94%A8/"
+            },
+            {
+              "title": "在用于 Xcode 开 发 的 macOS 运行器上安装 Apple 证书 - GitHub 文档",
+              "url": "https://docs.github.com/zh/actions/how-tos/deploy/deploy-to-third-party-platforms/sign-xcode-applications"
+            }
+          ]
+        },
+        {
+          "rank": 28,
+          "headline": "月之暗面发布K3.2 Flash，定价与DeepSeek拉平",
+          "url": "http://www.geekpark.net/news/376140",
+          "tldr": "月之暗面正式发布其首款Flash系列轻量模型K3.2 Flash，支持100万token上下文以及原生图片和视频输入。",
+          "summary": "月之暗面正式发布其首款Flash系列轻量模型K3.2 Flash，支持100万token上下文以及原生图片和视频输入。国内API定价为每百万token输入2元、输出8元，缓存命中输入0.04元，与DeepSeek V4.1 Flash高峰时段价格完全一致，输出价格较K3下降92%。 此举补齐了月之暗面在轻量模型赛道的缺口，并直接对标DeepSeek定价，将进一步加剧国内大模型API的价格竞争。这也反映出头部厂商正把资源转向低价高吞吐的Flash模型，这类模型已在OpenRouter等平台的真实token消耗中占据主导。 官方跑分均在最高推理档位Max下取得，K3.2 Flash在Terminal-Bench 4.1上落后DeepSeek V4.1 Flash 0.5分，但在GDP.pdf长文档任务上领先10.2分；官方也承认存在过度解释、Max档过度思考以及偶尔越界探索文件等已知局限。模型已在华为昇腾950DT和平头哥真武M890上完成优化适配，API与模型权重将在未来几周开放。",
+          "source_type": "rss",
+          "source_name": "极客公园",
+          "published": "12月30日 03:22",
+          "score": 7.0,
+          "tags": [
+            "月之暗面",
+            "Kimi",
+            "大模型",
+            "API定价",
+            "轻量模型"
+          ],
+          "background": "Flash模型是主打速度与成本的轻量级变体，而非追求最强推理深度，这一品类由谷歌在2024年随Gemini Flash推广开来，中国厂商自2025年年中起纷纷跟进。提示缓存（Prompt Caching）通过复用已缓存的KV状态，让重复输入前缀的价格大幅降低，因此缓存输入价格通常只有常规价格的一小部分。月之暗面今年7月发布的K3总参数达2.8万亿，当时API定价为每百万token输入20元、输出100元，后因算力紧缺而收缩。",
+          "references": [
+            {
+              "title": "Prompt Caching in the API | OpenAI",
+              "url": "https://openai.com/index/api-prompt-caching/"
+            },
+            {
+              "title": "Flash Lightweight Models vs Pro Full Version: How... - KongchangAI",
+              "url": "https://kongchang.com/en/articles/flash-lightweight-models-vs-pro-full-version-how-big-is-the-real-world-performance-gap"
+            },
+            {
+              "title": "LLM Rankings | OpenRouter",
+              "url": "https://openrouter.ai/rankings"
+            }
+          ]
+        },
+        {
+          "rank": 29,
+          "headline": "2026年中国加速太空织网，下一场竞争在地球",
+          "url": "https://www.huxiu.com/article/4918670.html?f=rss",
+          "tldr": "一篇行业分析文章指出，2026年中国将加速卫星星座与太空基础设施建设，卫星互联网正从高轨组网转向低轨星座组网。",
+          "summary": "一篇行业分析文章指出，2026年中国将加速卫星星座与太空基础设施建设，卫星互联网正从高轨组网转向低轨星座组网。文章认为，真正的决胜竞争将回到地球，体现在产业链、商业生态与地面应用等层面。 卫星互联网正成为战略性基础设施竞赛，若SpaceX的Starlink等美国星座按计划推进，美国可能占据卫星互联网90%以上的空间资源。因此，中国加速星座组网对国家竞争力、频谱与轨道资源分配以及整个太空经济都具有直接影响。 中国卫星互联网通过两条路径并行建设：以中星系列为代表的高轨星座已基本完成组网，低轨星座则主要以小卫星和微小卫星为主。该分析属于宏观行业视角，缺乏一手数据或独家信息，且发布在综合科技商业栏目而非专业航天媒体。",
+          "source_type": "rss",
+          "source_name": "虎嗅",
+          "published": "12月31日 01:44",
+          "score": 6.0,
+          "tags": [
+            "中国航天",
+            "卫星互联网",
+            "太空经济",
+            "产业竞争",
+            "科技战略"
+          ],
+          "background": "传统地面互联网依靠光纤和基站传输信号，而卫星互联网在距地面约500至2000公里的低轨道部署大量小卫星，形成覆盖全球的“天网”。当卫星数量达到一定规模后，卫星互联网服务便具备技术可行性。太空经济涵盖卫星制造、发射、地面设备及下游应用，日益被视为国家科技实力的体现。",
+          "references": [
+            {
+              "title": "finance.sina.com.cn/stock/stockzmt/2024-12-12/doc-inczeqss9851368....",
+              "url": "https://finance.sina.com.cn/stock/stockzmt/2024-12-12/doc-inczeqss9851368.shtml"
+            },
+            {
+              "title": "全球 卫 星 互 联 网 关键 技 术 竞争态势与启示|天基|宇宙| 卫 星 通信_ 网 易订阅",
+              "url": "https://www.163.com/dy/article/J829ER1L05119RIN.html"
+            },
+            {
+              "title": "36氪_让一部分人先看到未来",
+              "url": "https://eu.36kr.com/zh/p/3443721648493955"
+            }
+          ]
+        },
+        {
+          "rank": 30,
+          "headline": "新瑞鹏创始成员张延忠逝世",
+          "url": "https://www.huxiu.com/article/4918671.html?f=rss",
+          "tldr": "据虎嗅报道，新瑞鹏宠物医疗集团创始成员张延忠逝世。",
+          "summary": "据虎嗅报道，新瑞鹏宠物医疗集团创始成员张延忠逝世。他曾参与打造中国最大的连锁宠物医院体系。 张延忠的逝世使外界关注到中国最大连锁宠物医院背后的核心人物，该公司在快速整合的宠物医疗市场中具有重要影响力。不过该消息主要属于人物讣告，对行业运营或技术变革的直接影响有限。 报道未披露张延忠的年龄、去世原因，以及他在新瑞鹏的具体职务和任职时间。新瑞鹏在全国运营超过1000家宠物医院，深耕宠物医疗领域二十余年。",
+          "source_type": "rss",
+          "source_name": "虎嗅",
+          "published": "12月31日 01:42",
+          "score": 6.0,
+          "tags": [
+            "新瑞鹏",
+            "宠物医疗",
+            "人物逝世",
+            "连锁医院",
+            "行业新闻"
+          ],
+          "background": "新瑞鹏宠物医疗集团是中国宠物医疗行业的开拓者，核心业务专注于宠物医疗与健康管理服务，在全国拥有超过1000家宠物医院。2025年中国宠物医疗市场规模达到863亿元，行业正受到连锁化和资本化的双重驱动。该行业呈现“大行业、小企业”的特征，但连锁化进程正在加速。",
+          "references": [
+            {
+              "title": "公 司 简介- 新 瑞 鹏 宠 物 医 疗 集 团 有限 公 司",
+              "url": "https://ruipengpet.com/intro"
+            },
+            {
+              "title": "预见2026：《2026...",
+              "url": "https://www.163.com/dy/article/KP90JS2K051480KF.html"
+            },
+            {
+              "title": "2025...",
+              "url": "https://m.chinairn.com/news/20250612/173220549.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "customer-service",
+      "title": "🎧 客服行业动态",
+      "items": [
+        {
+          "rank": 31,
+          "headline": "韩国出台公共机构AI智能体来电接听指南",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1seUNTb3lNUDVyRnM1UWlaUE1ZS1ZaTjNpaHZQZTZ4UWpOektmZGZEUU9CWkNLdVBIOFNIeW5HQzliVHhGc0EyZTVaWFU?oc=5",
+          "tldr": "韩国发布了针对公共机构接听AI智能体来电的官方指南，明确规定当AI智能体辱骂或反复来电时，客服人员有权挂断电话。",
+          "summary": "韩国发布了针对公共机构接听AI智能体来电的官方指南，明确规定当AI智能体辱骂或反复来电时，客服人员有权挂断电话。该指南旨在为客服行业应对AI骚扰电话提供规范化框架。 这是首批专门针对AI智能体作为来电方的政府指南之一，为公共机构和客服运营方应对AI骚扰提供了具体依据。随着AI语音智能体日益普及，该指南可能成为其他国家和行业的政策参考范本。 该指南适用于公共机构，主要针对AI智能体使用辱骂性语言或反复来电的情形，赋予客服人员终止此类通话的权利。现有报道未披露具体的技术标准或处罚措施。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 05:38",
+          "score": 7.0,
+          "tags": [
+            "AI客服",
+            "行业规范",
+            "韩国政策",
+            "骚扰电话治理",
+            "智能体"
+          ],
+          "background": "AI语音智能体越来越多地用于外呼场景，包括营销和客服，可能产生大量难以与真人来电区分的自动化电话。韩国一直在积极监管AI，包括要求对AI生成内容和合成语音进行标识的透明度指南。此次新指南将监管关注延伸至公共机构的来电接听环节。",
+          "references": [
+            {
+              "title": "Top 6 AI Voice Agents in South Korea (2026) | Seavoice",
+              "url": "https://seavoice.ai/blog/top-6-ai-voice-agents-south-korea"
+            },
+            {
+              "title": "Korea Telephony Compliance for AI Voice Agents : Caller -ID...",
+              "url": "https://maldives7700-commits.github.io/guides/en-korea-voice-ai-telephony-caller-id-pre-registration-compliance-2026.html"
+            }
+          ]
+        },
+        {
+          "rank": 32,
+          "headline": "加州立法：消费者有权要求与真人客服通话",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9OTVlITGwzWlNnSHNxdFM1NVBUcmFqTXRJZDlOSl8wZnIzUWFkN0FUbGc1bWp0VUxUOFhFdmN3VUN1VzY4TkE?oc=5",
+          "tldr": "加州《第1609号议会法案》（即《获得真人客服权利法案》）将于2027年1月1日生效，要求面向加州消费者的大型企业必须允许消费者在提出要求时接通真人客服。",
+          "summary": "加州《第1609号议会法案》（即《获得真人客服权利法案》）将于2027年1月1日生效，要求面向加州消费者的大型企业必须允许消费者在提出要求时接通真人客服。这是美国首部强制要求企业为AI聊天机器人和自动语音系统提供“转人工”通道的法律。 该法律树立了监管先例，可能被其他州效仿，迫使呼叫中心重新审视人员配置、IVR与聊天机器人设计以及合规流程。它将直接影响在加州运营的大型企业及其客服自动化供应商。 该法律适用于面向加州消费者的大型企业，要求企业在消费者提出请求时提供真人客服，相关报道提到接通真人的时限标准为15分钟。它与加州另一部AI披露法规SB 243相辅相成，后者要求告知用户其正在与机器人交互。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 17:21",
+          "score": 7.0,
+          "tags": [
+            "customer-service",
+            "regulation",
+            "California",
+            "AI-automation",
+            "contact-center"
+          ],
+          "background": "加州近期加快了对面向消费者的AI服务的监管步伐，州长已签署多项AI透明度与聊天机器人披露法案。AB 1609针对的是消费者被困在自动语音菜单和聊天机器人循环中、无法联系到真人的日益增长的不满。与之类似的SB 243等披露类法律解决的是另一个问题：明确告知用户他们正在与AI而非真人对话。",
+          "references": [
+            {
+              "title": "California to chatbot-weary customers : Starting in... - Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+            },
+            {
+              "title": "California AI customer service law : a human in 15... — Bamboo Flags",
+              "url": "https://bambooflags.com/blog/california-ai-customer-service-law.html"
+            },
+            {
+              "title": "AI Spokespeople, Chatbots and Content Disclosures Laws Enacted in",
+              "url": "https://natlawreview.com/article/california-enacts-ai-spokespeople-chatbots-and-content-disclosures-laws"
+            }
+          ]
+        },
+        {
+          "rank": 33,
+          "headline": "拼多多将客服热线改造为“老人友好”模式",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1NtX19aNDZSUWhKenh1Rkd6bHRJcmJZQ05UN09Nek9fTnBVTncxeF9rY0VLQ3lpdGdKenZOSkhYdkRNUFhxOVdCQzYtZzVoZEFvVkZjVk1saEJ6OVdJWlVsWWZYOW4xREF0QnVidjhLRGRObnZiQTNsTzVUcjV4TFo5SQ?oc=5",
+          "tldr": "拼多多将其客服热线改造为适老化的“老人友好”模式，旨在提升老年用户的服务可及性，是其电商适老化探索的一部分。",
+          "summary": "拼多多将其客服热线改造为适老化的“老人友好”模式，旨在提升老年用户的服务可及性，是其电商适老化探索的一部分。此举是大型平台针对中国不断增长的老年群体服务需求所采取的具体实践。 随着中国人口快速老龄化，电商平台面临越来越大的压力，需要让服务对老年人更友好，拼多多的热线改造有望为行业适老化服务标准提供参考。这标志着适老化从产品层面延伸到全流程服务可及性，将影响数百万老年网购用户及其家庭。 该举措聚焦客服热线这一老年人常因复杂菜单和智能语音系统而难以使用的渠道。报道未披露具体技术功能、上线时间或覆盖指标，因此改造的具体范围尚不明确。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 23:00",
+          "score": 6.0,
+          "tags": [
+            "适老化服务",
+            "客服热线",
+            "电商客服",
+            "拼多多",
+            "用户体验"
+          ],
+          "background": "中国一直在推动消费服务领域的适老化改造，监管部门已就家电和金融机构的适老化标准发布指引。2024年底，有关部门明确鼓励金融机构完善客服热线的人工后台分类服务，配置老年人专属服务并通过多种信息精准识别客户年龄。电商平台也开始探索智能客服适老化升级，包括方言语音识别等，以服务银发经济。",
+          "references": [
+            {
+              "title": "gov.cn/zhengce/zhengceku/202411/content_6987096.htm",
+              "url": "https://www.gov.cn/zhengce/zhengceku/202411/content_6987096.htm"
+            },
+            {
+              "title": "银发消费需求急速升温 电 商 挖掘 适 老 化 消费潜力-新华网",
+              "url": "https://www.news.cn/fashion/20231025/3e536a017aff4477bd00b8a308261913/c.html"
+            },
+            {
+              "title": "电 商 平台智能客服的 适 老 化 升级方案",
+              "url": "https://pdf.hanspub.org/ecl_2314835.pdf"
+            }
+          ]
+        },
+        {
+          "rank": 34,
+          "headline": "微软客服被指用盗版脚本激活Windows 11许可证",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNzBCS21sbjJ6RlFjNmFwNmNVaUFLcFg5ekVZU1VuUVdWNExmalBJYkE0c2dEWFd1QzYyODgzNDRwYWpjd2k0RVBSMGl3UlhEZ2pCWUdRMTZlYThIMEZaQw?oc=5",
+          "tldr": "有用户反映，在正版Windows 11激活失败后，微软客服竟被指使用盗版激活脚本为其激活许可证。",
+          "summary": "有用户反映，在正版Windows 11激活失败后，微软客服竟被指使用盗版激活脚本为其激活许可证。该事件被cnBeta、驱动之家、搜狐网等多家中文科技媒体报道，凸显了软件厂商自身在合规上的尴尬矛盾。 该事件引发了外界对微软技术支持运营中合规与流程控制风险的严重担忧，可能削弱客户对正版授权的信任。同时也凸显了加强客服人员培训与监管、防止其使用未授权工具的必要性。 该事件目前仅为单一用户案例，并非行业普遍现象，具体使用的激活脚本也尚未被官方确认。此类脚本通常依赖KMS模拟或HWID伪造等方法，常见于Microsoft Activation Scripts（MAS）等开源工具中。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 19:34",
+          "score": 6.0,
+          "tags": [
+            "customer service",
+            "Microsoft support",
+            "software licensing",
+            "support compliance",
+            "service quality"
+          ],
+          "background": "Windows 11需要有效的数字许可证或产品密钥才能激活，而正版激活可能因硬件变更、授权服务器问题或账户不匹配而失败。盗版激活脚本（如通过Microsoft Activation Scripts等开源项目传播的工具）利用KMS模拟或硬件ID伪造来绕过授权检查。微软客服人员本应遵循严格的授权合规流程，因此被指使用此类工具构成了对内部政策的明显违反。",
+          "references": [
+            {
+              "title": "massgravel/Microsoft- Activation - Scripts : Open-source Windows and...",
+              "url": "https://github.com/massgravel/Microsoft-Activation-Scripts"
+            },
+            {
+              "title": "Microsoft Activation Scripts | MAS",
+              "url": "https://massgrave.dev/"
+            }
+          ]
+        },
+        {
+          "rank": 35,
+          "headline": "谭秦东去世后鸿茅药酒全网下架，官网无法访问",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1NE1NQTc0bGZTMm1sTmNXbksxX2RIUHJSZFlIRWd6cXMwR1NjZG5NdVFJcVJ6QWFONVM2dnFNc1JfOG9PT2REVm5ZUW4?oc=5",
+          "tldr": "在医生谭秦东去世（终年47岁）后，鸿茅药酒在全网电商平台被下架，公司官网无法访问，客服电话无人应答。",
+          "summary": "在医生谭秦东去世（终年47岁）后，鸿茅药酒在全网电商平台被下架，公司官网无法访问，客服电话无人应答。与此同时，谭秦东的电商橱窗一夜之间新增订单超过4万件，多款商品售罄。 这一事件凸显了严重的企业危机管理失败：面对重新引发的公众审视，公司选择沉默和下架而非透明沟通，这可能进一步侵蚀消费者信任。同时，它也表明公众的同情可以迅速转化为对曾因批评大企业而遭受迫害的个人的商业支持。 据报道，鸿茅药酒官网在无法访问前疑似遭到黑客攻击，其旗舰店下架了产品，且没有人工客服回应。报道称，鸿茅客服拒绝就此事置评，仅表示“我们不做相关讨论”。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 08:36",
+          "score": 6.0,
+          "tags": [
+            "customer service",
+            "crisis management",
+            "product recall",
+            "e-commerce",
+            "public relations"
+          ],
+          "background": "2017年12月，医生谭秦东发表文章质疑在老年群体中热销的鸿茅药酒的安全性和有效性。鸿茅药酒随后报案，2018年谭秦东在广州被内蒙古凉城县警方跨省抓捕并羁押97天，引发全国对跨省抓捕批评者的强烈愤慨。该案成为企业权力和地方保护主义的象征，谭秦东的去世使公众再次关注这一争议。",
+          "references": [
+            {
+              "title": "谭秦东 事 件 - 维基百科，自由的百科全书",
+              "url": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6"
+            },
+            {
+              "title": "医 生 谭秦东去世引中国网民悼念 八年前旧案为何重提 - BBC News 中文",
+              "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/simp"
+            },
+            {
+              "title": "穿越大半个中国来 抓 你？ 三问 鸿 茅 药 酒 事 件 _经济频道_央视网(cctv.com)",
+              "url": "https://jingji.cctv.com/2018/04/18/ARTIZWyBb1VzXcqPPtxFXzxx180418.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 36,
+          "headline": "京东在苏北小城打造全球最大物理AI运营中心",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2l4OFlZN0FnOTFCYURSN255akpQa2VJQjJETVVKdmpjZEd2cUdocU53YTZQMUtMa1JTQm5RajJPcnhMdndEN0Yza1VrOUVhTmZJZDZXTHE1aG5MRDBBeTFoVHVXaHZ3ZHkwNy1iTXBfVGp5QU41UjBUNDRCUDdrLUNsTVVwZ1Fw?oc=5",
+          "tldr": "京东在苏北小城投资230亿元建设其称为全球最大的物理世界运营中心，预计将带动10万人就业。",
+          "summary": "京东在苏北小城投资230亿元建设其称为全球最大的物理世界运营中心，预计将带动10万人就业。该中心将物理AI应用于物流、客服等真实运营场景。 该项目展示了AI与大规模实体运营结合的新模式，对客服与运营行业具有示范意义。这也表明物理AI正在中国欠发达地区从概念走向商业化落地。 230亿元投资和10万人就业是报道的核心数字，但报道未披露所涉及AI系统的技术细节。京东此前曾表示不会开除被机器取代的一线员工，并计划继续成为中国员工数量最多的企业。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 11:34",
+          "score": 6.0,
+          "tags": [
+            "京东",
+            "物理AI",
+            "运营中心",
+            "就业",
+            "客服行业"
+          ],
+          "background": "物理AI指机器人、摄像头、自动驾驶车辆等能够在物理世界中感知、理解、推理并执行动作的自主系统，英伟达CEO黄仁勋称其为生成式AI之后的下一波浪潮。京东长期将自身定位为横跨物理与数字世界的公司，既运营庞大的物流基础设施，也具备数字能力。该公司还在持续加大研发投入并开发自有大模型，包括开源的JoyAI-LLM Flash。",
+          "references": [
+            {
+              "title": "黄仁勋的“ 物 理 AI ”，对中国制造来说真不 是 好消息",
+              "url": "https://www.163.com/dy/article/KIMKODBS0535ORBB.html"
+            },
+            {
+              "title": "news.qq.com/rain/a/20260527A09KGX00",
+              "url": "https://news.qq.com/rain/a/20260527A09KGX00"
+            },
+            {
+              "title": "163.com/dy/article/KSQ4M2220550WHYR.html",
+              "url": "https://www.163.com/dy/article/KSQ4M2220550WHYR.html"
+            }
+          ]
+        },
+        {
+          "rank": 37,
+          "headline": "8元套餐用户被称“低端客户” 服务观念偏差引争议",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44OXJPa1NKdURmQmtJOGJpRXg2QU5xeU1VQXVUc21zOHFQbnJiNDI4TFdmMG5ja2xYTDRGVUtiaWRaVHVUZ1pldnNCZ05MSVcxcUJhaF9LX0FvVU5ua1JrRnRrendSWWpoUHFaa0x3cnU?oc=5",
+          "tldr": "据中华网报道，一名使用8元月租电话套餐的电信用户被客服人员称为“低端客户”。",
+          "summary": "据中华网报道，一名使用8元月租电话套餐的电信用户被客服人员称为“低端客户”。该事件引发公众对客服行业服务观念偏差及客户分级做法争议。 这一争议凸显了客户分级可能演变为歧视性服务态度的问题，引发人们对电信运营商及其他服务行业如何公平对待低消费客户的伦理质疑。这可能促使企业审视内部服务标准和员工培训，确保不论套餐价格高低都获得平等对待。 事件核心是一名用户的8元套餐被作为贴上“低端”标签的依据，报道将其定性为服务观念偏差而非孤立事件。现有报道中未提及电信运营商的官方回应或相关处理措施。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 05:31",
+          "score": 6.0,
+          "tags": [
+            "customer service",
+            "service bias",
+            "telecom",
+            "customer segmentation",
+            "industry ethics"
+          ],
+          "background": "客户分级是企业常见的经营做法，即按消费金额、使用量或价值对客户分组，以分配资源并提供差异化服务。在中国电信市场，8元套餐等低价套餐常被希望以最低成本保留号码的用户使用。当分级以贬低客户的方式表达或执行时，可能与消费者权益保护预期及公众对平等服务的认知产生冲突。"
+        },
+        {
+          "rank": 38,
+          "headline": "消费者让AI代办退款，真人客服面临新难题",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12SG5ndXM0LVBBaVNZdkNHRDlteGpUOU1tcTBJUmhmdFlsN2xrUVc4S2RxMnN2eC1yRm5MUDhWN255TVpKTkwxVjE5d0Q?oc=5",
+          "tldr": "来自 www.itsdw.cn 的一则报道指出，越来越多的消费者开始让 AI 智能体代为处理退款申请，这给真人客服代表带来了新的难题。",
+          "summary": "来自 www.itsdw.cn 的一则报道指出，越来越多的消费者开始让 AI 智能体代为处理退款申请，这给真人客服代表带来了新的难题。该条目仅为简短的 RSS 摘要，缺乏实质性细节，但反映出租后支持团队正面临一种新兴的运营挑战。 这一趋势之所以重要，是因为 AI 智能体正从简单的聊天机器人转变为能够代表消费者进行协商和交易的自主行动者，这可能重塑企业维护客户关系和处理客服工作量的方式。真人客服可能会越来越多地面对自动化、持续性甚至对抗性的请求，从而需要新的升级处理与身份验证策略。 该来源未提供技术细节，但相关研究指出，智能体式 AI 在适应性和情境判断方面仍存在局限，无法在没有人工介入的情况下可靠地解决所有客服请求。英国竞争与市场管理局（CMA）等监管机构也在审视智能体式 AI 对消费者的影响，包括 AI 智能体使用的透明度以及是否符合消费者法律。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 08:02",
+          "score": 6.0,
+          "tags": [
+            "customer service",
+            "AI agents",
+            "refunds",
+            "human-AI collaboration",
+            "industry trends"
+          ],
+          "background": "AI 智能体是经过训练、能够代表消费者行事的自主系统，它们可以做出选择、完成交易，甚至在未被提示的情况下发起购买。在客户服务领域，智能体式 AI 正越来越多地用于端到端解决问题，而不仅仅是将工单转交给人工。随着这些智能体承担起原本由企业平台掌控的发现、比较、协商和购买决策，人们开始质疑它们究竟服务于谁的利益，以及客户关系归谁所有。",
+          "references": [
+            {
+              "title": "Who Owns the Customer in the Age of AI Agents ?",
+              "url": "https://hbr.org/2026/10/who-owns-the-customer-in-the-age-of-ai-agents"
+            },
+            {
+              "title": "Agentic AI and Human -in-the-Loop Interventions: Field Experimental...",
+              "url": "https://arxiv.org/pdf/2605.14830"
+            },
+            {
+              "title": "CMA focus on agentic AI and impact on consumers | Herbert Smith...",
+              "url": "https://www.hsfkramer.com/notes/crt/2026-03/cma-focus-on-agentic-ai-and-impact-on-consumers"
+            }
+          ]
+        },
+        {
+          "rank": 39,
+          "headline": "微信被曝灰度测试聊天记录云备份，腾讯客服回应",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUg3Ukc4d0NXWmh0SGdnMUlOTWVGcnZ2SUhMZW5Oblk1QUlKblpha01OVFVGa1RkVFY3R0Y2NUxoOVhtc1RSLS1RN0hBXzNqem1mTlJtMFUxM0pWX0JvOFQtSDJKTUZSUzVDbVdxNFpNSmRTOFNRWmlOeVVGT25CSG9UX2tSVnZX?oc=5",
+          "tldr": "据报道，微信正在灰度测试聊天记录云备份功能，腾讯客服已就此作出回应。",
+          "summary": "据报道，微信正在灰度测试聊天记录云备份功能，腾讯客服已就此作出回应。该功能有望让用户无需连接电脑或外部存储设备即可将聊天记录备份至云端。 聊天记录备份长期以来是微信超过十亿用户的痛点，此前用户只能借助电脑或外部存储设备保存对话。原生云备份功能将大幅降低换机时的数据丢失风险，并可能改变用户管理数字记忆的方式。 据报道，云备份功能要求用户设置密码，在其他设备上开启备份时需输入该密码，从而增加一层保护。此前2025年6月微信iOS版已测试将备份范围从电脑拓展至U盘和SSD等外部存储设备，云备份则进一步省去了连接外部硬件的步骤。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月31日 01:39",
+          "score": 4.0,
+          "tags": [
+            "WeChat",
+            "cloud backup",
+            "customer service",
+            "Tencent",
+            "product update"
+          ],
+          "background": "微信官方的聊天记录备份传统上需要将手机连接电脑，市面上也出现了WX Backup等第三方工具用于导出iPhone聊天数据。灰度测试是互联网产品常见的做法，即先向小部分用户开放新功能，再逐步扩大范围。微信此前已在AI帮写、转账新功能等方面采用过这一方式。",
+          "references": [
+            {
+              "title": "news.mydrivers.com/1/1176/1176935.htm",
+              "url": "https://news.mydrivers.com/1/1176/1176935.htm"
+            },
+            {
+              "title": "163.com/dy/article/GCKO8PK405118LQH.html",
+              "url": "https://www.163.com/dy/article/GCKO8PK405118LQH.html"
+            }
+          ]
+        },
+        {
+          "rank": 40,
+          "headline": "香港女子网购耳机遭假客服诈骗损失逾四万港元",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQcjBoU2N4UDdxazJzQ2U2T0hCZFFSS0VMdzFQTFFOeWd4VXlEVTk3MTBNaC01WXlqUGFLekVMa3dya0lVaUNvRW9WSGZOZzhDd0tvY2dkMFo3cmVMUUIwcWJxTXpwSTVWczdwQjltWnVDNDdpQUVEdWtrcXRfbHc4YzdpTlpRdTRzbVVtMDNxMkhlSWN0OVF2NmtOXzhtcWE1MEo5R0JFeDFIT2poekRKZnFoYXVEaDYyQktWNnk2cno3LXVHMkM4SjBOSlZmd3Qwbl9YVVk4cGJ3YjNPMXhIQ25wRjJEZGRHLXA3WEJCSlVhaVZyaEFEaTY2b3lIT1hUbFQ1ZFU0WC01WlVuODhNdW41WENBVVJjaEpQNFlfNnFkUERQZTV4eFN1bnRhdHRQd0tFVzloRzR0bGdNZEhGR21kT040aFdxYmRjYmxWMFRtZ29wMnVFT0txZkJ1WmltOUV5ZDNvanppRnJfZ2ctM1BjSWo3aUt4eVpzY1I1cHdUUnd6aEVDeTAzdlg3djhZRlp6MXU2RGZRdUtjdlI4WHhWZGhpQ1IzZUNZb09iZw?oc=5",
+          "tldr": "香港一名女子网购耳机后，被冒充电商客服的骗子以订单有问题、需办理退款为由，诱骗其提供验证码，最终损失超过四万港元。",
+          "summary": "香港一名女子网购耳机后，被冒充电商客服的骗子以订单有问题、需办理退款为由，诱骗其提供验证码，最终损失超过四万港元。警方随后提醒公众，官方客服绝不会通过电话要求客户转账。 该案展示了常见的冒充客服诈骗手法：骗子利用泄露或猜测到的订单信息伪装成正规客服，从而骗取信任。这也再次强调了防骗常识——真正的客服不会通过电话要求转账或索取验证码。经常网购的消费者是主要受害群体，事件也凸显了电商平台加强订单数据保护和客户身份核验的必要性。 据报道，骗子已掌握受害人耳机订单的具体细节，使这通假客服电话显得可信，受害人因此被说服提供验证码以完成所谓的退款。损失金额超过四万港元，警方借此案再次强调官方人员不会通过电话要求银行转账。",
+          "source_type": "rss",
+          "source_name": "客服行业动态",
+          "published": "12月30日 12:42",
+          "score": 4.0,
+          "tags": [
+            "customer-service",
+            "fraud-prevention",
+            "e-commerce",
+            "impersonation-scam",
+            "consumer-protection"
+          ],
+          "background": "冒充诈骗是指骗子伪装成可信机构或个人，以窃取钱财或个人信息，假客服电话是其中一种常见形式。在电商场景中，骗子常利用通过数据泄露、网络钓鱼或社会工程手段获得的订单信息，让消费者相信退款或账户问题真实存在，进而索要验证码、远程控制权限或要求转账。验证码是用于确认交易或账户变更的一次性安全码，一旦泄露，攻击者就可能绕过账户保护措施。",
+          "references": [
+            {
+              "title": "Fake Customer Support Scam : Verification Checklist",
+              "url": "https://fraud.link/fake-customer-support-scam-prevention-verify-help"
+            },
+            {
+              "title": "How Phishing Attacks Target ecommerce Businesses and... | Huntress",
+              "url": "https://www.huntress.com/retail-cybersecurity-guide/how-phishing-attacks-target-ecommerce-businesses"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
